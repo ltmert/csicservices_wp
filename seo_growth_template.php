@@ -307,12 +307,13 @@
         </div>
     </section>
 
-    <!--
-      PLACEHOLDER SECTION — hidden via display:none below because no real proof has been provided yet.
-      Fill in [PROOF_1], [PROOF_2], and [TESTIMONIAL_1] with real numbers/quotes, then delete the
-      inline style="display:none" to make this section visible. Do not unhide with placeholder text left in place.
-    -->
-    <section class="py-20 bg-white" style="display:none;">
+    <?php
+    /*
+    NEEDS REAL PROOF: Results section, pulled server-side (not just display:none)
+    so the [PROOF_1]/[PROOF_2]/[TESTIMONIAL_1] placeholder text never reaches the
+    page source. Restore once real numbers/quotes are supplied:
+
+    <section class="py-20 bg-white">
         <div class="max-w-7xl mx-auto px-6">
             <div class="text-center mb-16">
                 <h2 class="text-gray-900">Results</h2>
@@ -330,6 +331,8 @@
             </div>
         </div>
     </section>
+    */
+    ?>
 
     <section class="py-20 bg-blue-50">
         <div class="max-w-7xl mx-auto px-6">

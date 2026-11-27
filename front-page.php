@@ -151,10 +151,10 @@
             <div>
                 <span class="text-primary font-bold uppercase tracking-wider text-xs">Organic Growth & Performance Specialists</span>
                 <h1 class="text-5xl font-extrabold leading-tight mt-4 text-gray-900">
-                    The Tech <span class="text-primary">Infrastructure</span> <br>That Drives Your Digital Sales.
+                    Atlanta <span class="text-primary">SEO</span> &amp; Shopify<br>Growth Agency
                 </h1>
                 <p class="text-xl text-gray-600 mt-6 leading-relaxed">
-                    We fix the technical barriers holding your business back. Whether you’re scaling on <strong>Shopify</strong>, <strong>WordPress</strong>, or integrating <strong>Salesforce</strong>, we build the fast, secure foundation your brand needs to dominate search results.
+                    Based in Kennesaw, GA, we fix the technical barriers holding Atlanta and Georgia businesses back in search. Whether you’re scaling on <strong>Shopify</strong>, <strong>WordPress</strong>, or integrating <strong>Salesforce</strong>, we build the fast, secure foundation your brand needs to dominate search results.
                 </p>
                 <div class="mt-10 flex flex-col sm:flex-row gap-4 items-center">
                     <a href="https://csicservices.com/get-audit/"
@@ -238,11 +238,14 @@
                         <i class="fas fa-code text-2xl"></i>
                     </div>
                     <h3 class="text-xl font-bold mb-3">Tech & CRM Integration</h3>
-                    <ul class="text-gray-600 space-y-2 text-sm">
+                    <ul class="text-gray-600 space-y-2 text-sm mb-4">
                         <li><i class="fas fa-check text-green-500 mr-2"></i>Salesforce Full Integration</li>
                         <li><i class="fas fa-check text-green-500 mr-2"></i>Custom PHP/WordPress Dev</li>
                         <li><i class="fas fa-check text-green-500 mr-2"></i>API & Marketing Connectors</li>
                     </ul>
+                    <a href="<?php echo esc_url( home_url( '/salesforce-engineering-on-shore-admin-custom-ui/' ) ); ?>" class="text-xs font-black text-primary uppercase tracking-widest hover:opacity-75 transition text-decoration-none">
+                        See Salesforce Integration Services <i class="fas fa-arrow-right ml-1"></i>
+                    </a>
                 </div>
                 <!-- Service 3 -->
                 <div class="p-8 border border-gray-100 rounded-2xl hover:shadow-xl transition group bg-gray-50">
@@ -250,11 +253,27 @@
                         <i class="fas fa-chart-line text-2xl"></i>
                     </div>
                     <h3 class="text-xl font-bold mb-3">Organic & Paid Growth</h3>
-                    <ul class="text-gray-600 space-y-2 text-sm">
+                    <ul class="text-gray-600 space-y-2 text-sm mb-4">
                         <li><i class="fas fa-check text-green-500 mr-2"></i>SEO (Backlinks & Content)</li>
                         <li><i class="fas fa-check text-green-500 mr-2"></i>Google/FB/IG Paid Ads</li>
                         <li><i class="fas fa-check text-green-500 mr-2"></i>Pinterest & GBP Management</li>
                     </ul>
+                    <a href="<?php echo esc_url( home_url( '/atlanta-ppc-company/' ) ); ?>" class="text-xs font-black text-primary uppercase tracking-widest hover:opacity-75 transition text-decoration-none">
+                        See Atlanta PPC Services <i class="fas fa-arrow-right ml-1"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Industries We Serve -->
+            <div class="mt-16 text-center">
+                <p class="text-xs font-black text-gray-400 uppercase tracking-widest mb-4">Industries We Specialize In</p>
+                <div class="flex flex-wrap justify-center gap-4">
+                    <a href="<?php echo esc_url( home_url( '/csic-law-firm-seo-growth/' ) ); ?>" class="px-5 py-2 rounded-full border border-gray-200 text-sm font-semibold text-gray-700 hover:border-primary hover:text-primary transition text-decoration-none">
+                        Law Firm SEO
+                    </a>
+                    <a href="<?php echo esc_url( home_url( '/csic-dental-firm-seo-growth/' ) ); ?>" class="px-5 py-2 rounded-full border border-gray-200 text-sm font-semibold text-gray-700 hover:border-primary hover:text-primary transition text-decoration-none">
+                        Dental SEO
+                    </a>
                 </div>
             </div>
         </div>

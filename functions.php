@@ -586,3 +586,122 @@ function csic_shopify_audit_crm_webhook( $fields, $entry, $form_data, $entry_id 
   );
 }
 add_action( 'wpforms_process_complete', 'csic_shopify_audit_crm_webhook', 20, 4 );
+
+/**
+ * CSIC: ProfessionalService schema (NAP + service area).
+ *
+ * Rank Math's Organization graph (already in wp_head) doesn't carry a
+ * telephone, address, or service area today, so local/map-pack signals are
+ * missing. This adds a separate ProfessionalService entity with a distinct
+ * @id rather than touching Rank Math's "#organization" node, so the two
+ * don't collide. CSIC is a service-area business (no walk-in office), so
+ * only city/region/country are given — no street address.
+ *
+ * Longer term this belongs in Rank Math's own Local SEO settings
+ * (Titles & Meta > Local SEO) once someone fills those in from wp-admin;
+ * this theme-level block is the stopgap since that's config, not code.
+ */
+function csic_professional_service_schema() {
+	$schema = array(
+		'@context' => 'https://schema.org',
+		'@type'    => 'ProfessionalService',
+		'@id'      => home_url( '/#professionalservice' ),
+		'name'     => 'CSIC Services',
+		'url'      => home_url( '/' ),
+		'telephone' => '+1-404-590-2742',
+		'address'  => array(
+			'@type'           => 'PostalAddress',
+			'addressLocality' => 'Kennesaw',
+			'addressRegion'   => 'GA',
+			'addressCountry'  => 'US',
+		),
+		'areaServed' => array(
+			array(
+				'@type' => 'City',
+				'name'  => 'Atlanta',
+			),
+			array(
+				'@type' => 'AdministrativeArea',
+				'name'  => 'Atlanta Metropolitan Area',
+			),
+			array(
+				'@type' => 'State',
+				'name'  => 'Georgia',
+			),
+		),
+		'sameAs' => array(
+			'https://linkedin.com/company/csicservices',
+			'https://twitter.com/csicservices',
+		),
+	);
+
+	echo "\n<script type=\"application/ld+json\" class=\"csic-professional-service-schema\">" . wp_json_encode( $schema ) . "</script>\n";
+}
+add_action( 'wp_head', 'csic_professional_service_schema' );
+
+/**
+ * CSIC: Optional per-page FAQ, exposed to the REST API as post meta so new
+ * service/industry pages (template-service.php) can ship FAQ content +
+ * FAQPage schema without a dedicated template per page. Absent on every one
+ * of the 11 existing pages already using that template, so registering and
+ * rendering this has zero effect on them until they opt in.
+ */
+function csic_register_faq_meta() {
+	register_post_meta(
+		'page',
+		'csic_faq_json',
+		array(
+			'type'          => 'string',
+			'single'        => true,
+			'show_in_rest'  => true,
+			'auth_callback' => function () {
+				return current_user_can( 'edit_pages' );
+			},
+		)
+	);
+}
+add_action( 'init', 'csic_register_faq_meta' );
+
+/**
+ * Renders an FAQ accordion plus matching FAQPage JSON-LD from the current
+ * page's csic_faq_json meta (a JSON array of {question, answer} objects).
+ * No-ops silently if the meta is missing/invalid so templates can call this
+ * unconditionally.
+ */
+function csic_render_faq_section() {
+	$raw = get_post_meta( get_the_ID(), 'csic_faq_json', true );
+	if ( empty( $raw ) ) {
+		return;
+	}
+	$faqs = json_decode( $raw, true );
+	if ( empty( $faqs ) || ! is_array( $faqs ) ) {
+		return;
+	}
+
+	$schema = array(
+		'@context'   => 'https://schema.org',
+		'@type'      => 'FAQPage',
+		'mainEntity' => array(),
+	);
+
+	echo '<section class="py-20 px-6 bg-slate-50 border-t border-slate-100"><div class="max-w-3xl mx-auto"><h2 class="section-title text-center mb-10">Frequently Asked Questions</h2><div class="space-y-4">';
+	foreach ( $faqs as $faq ) {
+		if ( empty( $faq['question'] ) || empty( $faq['answer'] ) ) {
+			continue;
+		}
+		$schema['mainEntity'][] = array(
+			'@type'          => 'Question',
+			'name'           => wp_strip_all_tags( $faq['question'] ),
+			'acceptedAnswer' => array(
+				'@type' => 'Answer',
+				'text'  => wp_strip_all_tags( $faq['answer'] ),
+			),
+		);
+		echo '<details class="feature-card bg-white"><summary class="font-bold cursor-pointer">' . esc_html( $faq['question'] ) . '</summary><p class="text-sm text-slate-500 mt-3">' . wp_kses_post( $faq['answer'] ) . '</p></details>';
+	}
+	echo '</div></div></section>';
+
+	if ( ! empty( $schema['mainEntity'] ) ) {
+		echo '<script type="application/ld+json" class="csic-faq-schema">' . wp_json_encode( $schema ) . '</script>';
+	}
+}
