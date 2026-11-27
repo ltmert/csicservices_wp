@@ -586,3 +586,55 @@ function csic_shopify_audit_crm_webhook( $fields, $entry, $form_data, $entry_id 
   );
 }
 add_action( 'wpforms_process_complete', 'csic_shopify_audit_crm_webhook', 20, 4 );
+
+/**
+ * CSIC: ProfessionalService schema (NAP + service area).
+ *
+ * Rank Math's Organization graph (already in wp_head) doesn't carry a
+ * telephone, address, or service area today, so local/map-pack signals are
+ * missing. This adds a separate ProfessionalService entity with a distinct
+ * @id rather than touching Rank Math's "#organization" node, so the two
+ * don't collide. CSIC is a service-area business (no walk-in office), so
+ * only city/region/country are given — no street address.
+ *
+ * Longer term this belongs in Rank Math's own Local SEO settings
+ * (Titles & Meta > Local SEO) once someone fills those in from wp-admin;
+ * this theme-level block is the stopgap since that's config, not code.
+ */
+function csic_professional_service_schema() {
+	$schema = array(
+		'@context' => 'https://schema.org',
+		'@type'    => 'ProfessionalService',
+		'@id'      => home_url( '/#professionalservice' ),
+		'name'     => 'CSIC Services',
+		'url'      => home_url( '/' ),
+		'telephone' => '+1-404-590-2742',
+		'address'  => array(
+			'@type'           => 'PostalAddress',
+			'addressLocality' => 'Kennesaw',
+			'addressRegion'   => 'GA',
+			'addressCountry'  => 'US',
+		),
+		'areaServed' => array(
+			array(
+				'@type' => 'City',
+				'name'  => 'Atlanta',
+			),
+			array(
+				'@type' => 'AdministrativeArea',
+				'name'  => 'Atlanta Metropolitan Area',
+			),
+			array(
+				'@type' => 'State',
+				'name'  => 'Georgia',
+			),
+		),
+		'sameAs' => array(
+			'https://linkedin.com/company/csicservices',
+			'https://twitter.com/csicservices',
+		),
+	);
+
+	echo "\n<script type=\"application/ld+json\" class=\"csic-professional-service-schema\">" . wp_json_encode( $schema ) . "</script>\n";
+}
+add_action( 'wp_head', 'csic_professional_service_schema' );
