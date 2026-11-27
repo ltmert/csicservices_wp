@@ -47,7 +47,7 @@ get_header(); ?>
                     </div>
                     <div class="flex flex-wrap gap-4">
                         <a href="#audit" class="bg-blue-600 text-white px-8 py-4 rounded-xl font-bold text-sm uppercase tracking-widest hover:bg-blue-700 transition shadow-lg">Request Strategy</a>
-                        <a href="tel:4040000000" class="border-2 border-slate-200 text-slate-600 px-8 py-4 rounded-xl font-bold text-sm uppercase tracking-widest hover:bg-white transition">Speak to Expert</a>
+                        <a href="tel:+14045902742" class="border-2 border-slate-200 text-slate-600 px-8 py-4 rounded-xl font-bold text-sm uppercase tracking-widest hover:bg-white transition">Speak to Expert</a>
                     </div>
                 </div>
                 <div class="relative hidden lg:block">
@@ -119,6 +119,8 @@ get_header(); ?>
                 </div>
             </div>
         </section>
+
+        <?php csic_render_faq_section(); ?>
 
     <?php endwhile; ?>
 

@@ -638,3 +638,70 @@ function csic_professional_service_schema() {
 	echo "\n<script type=\"application/ld+json\" class=\"csic-professional-service-schema\">" . wp_json_encode( $schema ) . "</script>\n";
 }
 add_action( 'wp_head', 'csic_professional_service_schema' );
+
+/**
+ * CSIC: Optional per-page FAQ, exposed to the REST API as post meta so new
+ * service/industry pages (template-service.php) can ship FAQ content +
+ * FAQPage schema without a dedicated template per page. Absent on every one
+ * of the 11 existing pages already using that template, so registering and
+ * rendering this has zero effect on them until they opt in.
+ */
+function csic_register_faq_meta() {
+	register_post_meta(
+		'page',
+		'csic_faq_json',
+		array(
+			'type'          => 'string',
+			'single'        => true,
+			'show_in_rest'  => true,
+			'auth_callback' => function () {
+				return current_user_can( 'edit_pages' );
+			},
+		)
+	);
+}
+add_action( 'init', 'csic_register_faq_meta' );
+
+/**
+ * Renders an FAQ accordion plus matching FAQPage JSON-LD from the current
+ * page's csic_faq_json meta (a JSON array of {question, answer} objects).
+ * No-ops silently if the meta is missing/invalid so templates can call this
+ * unconditionally.
+ */
+function csic_render_faq_section() {
+	$raw = get_post_meta( get_the_ID(), 'csic_faq_json', true );
+	if ( empty( $raw ) ) {
+		return;
+	}
+	$faqs = json_decode( $raw, true );
+	if ( empty( $faqs ) || ! is_array( $faqs ) ) {
+		return;
+	}
+
+	$schema = array(
+		'@context'   => 'https://schema.org',
+		'@type'      => 'FAQPage',
+		'mainEntity' => array(),
+	);
+
+	echo '<section class="py-20 px-6 bg-slate-50 border-t border-slate-100"><div class="max-w-3xl mx-auto"><h2 class="section-title text-center mb-10">Frequently Asked Questions</h2><div class="space-y-4">';
+	foreach ( $faqs as $faq ) {
+		if ( empty( $faq['question'] ) || empty( $faq['answer'] ) ) {
+			continue;
+		}
+		$schema['mainEntity'][] = array(
+			'@type'          => 'Question',
+			'name'           => wp_strip_all_tags( $faq['question'] ),
+			'acceptedAnswer' => array(
+				'@type' => 'Answer',
+				'text'  => wp_strip_all_tags( $faq['answer'] ),
+			),
+		);
+		echo '<details class="feature-card bg-white"><summary class="font-bold cursor-pointer">' . esc_html( $faq['question'] ) . '</summary><p class="text-sm text-slate-500 mt-3">' . wp_kses_post( $faq['answer'] ) . '</p></details>';
+	}
+	echo '</div></div></section>';
+
+	if ( ! empty( $schema['mainEntity'] ) ) {
+		echo '<script type="application/ld+json" class="csic-faq-schema">' . wp_json_encode( $schema ) . '</script>';
+	}
+}
