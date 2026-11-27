@@ -109,6 +109,7 @@ get_header();
                         <i class="fas fa-magnifying-glass text-xl"></i>
                     </div>
                     <h3 class="font-extrabold text-lg text-slate-950 mb-4">Shopify SEO</h3>
+                    <p class="content-body text-sm mb-4">Most Shopify SEO problems are platform-specific &mdash; duplicate collection/tag URLs, thin auto-generated product pages, and theme bloat that slows page speed. We work inside those constraints rather than applying generic SEO advice that doesn't account for how Shopify actually builds its URLs and templates.</p>
                     <ul class="content-body text-sm space-y-3">
                         <li><i class="fas fa-check text-green-500 mr-2"></i>Technical SEO: site speed, crawlability, duplicate collection URLs</li>
                         <li><i class="fas fa-check text-green-500 mr-2"></i>Product &amp; collection page optimization that ranks and converts</li>
@@ -121,11 +122,39 @@ get_header();
                         <i class="fas fa-bullseye text-xl"></i>
                     </div>
                     <h3 class="font-extrabold text-lg text-slate-950 mb-4">Paid Ads</h3>
+                    <p class="content-body text-sm mb-4">Paid and organic usually get run by two teams working from two different keyword lists. We run both against the same product and collection data, so ad spend reinforces what's already ranking instead of competing with it for budget and attention.</p>
                     <ul class="content-body text-sm space-y-3">
                         <li><i class="fas fa-check text-green-500 mr-2"></i>Google Shopping &amp; Performance Max campaign management</li>
                         <li><i class="fas fa-check text-green-500 mr-2"></i>Meta &amp; Instagram ads built around your product catalog</li>
                         <li><i class="fas fa-check text-green-500 mr-2"></i>Retargeting &amp; abandoned-cart ad flows</li>
                         <li><i class="fas fa-check text-green-500 mr-2"></i>Conversion tracking tied to GA4 &amp; Shopify analytics</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WHO THIS IS FOR -->
+    <section class="py-24 bg-slate-50 border-y border-slate-100 px-6">
+        <div class="max-w-4xl mx-auto">
+            <div class="text-center mb-14">
+                <h2 class="section-title">Who This Is For</h2>
+            </div>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="feature-card bg-white">
+                    <h3 class="font-bold text-slate-950 mb-3"><i class="fas fa-check-circle text-green-500 mr-2"></i>A good fit if:</h3>
+                    <ul class="content-body text-sm space-y-2">
+                        <li>Your store has real product/order history (not pre-launch) and you need both traffic and conversion work, not just one.</li>
+                        <li>You're currently running SEO and ads through separate vendors and suspect they're not coordinated.</li>
+                        <li>You want a defined audit before committing to a retainer.</li>
+                    </ul>
+                </div>
+                <div class="feature-card bg-white">
+                    <h3 class="font-bold text-slate-950 mb-3"><i class="fas fa-circle-xmark text-slate-400 mr-2"></i>Probably not a fit if:</h3>
+                    <ul class="content-body text-sm space-y-2">
+                        <li>Your store isn't live yet &mdash; talk to us about a build first (see our <a href="https://csicservices.com/website-design-atlanta/">website design &amp; development</a> page).</li>
+                        <li>You're looking for a one-off audit report with no follow-on work &mdash; see our <a href="https://csicservices.com/seo-growth-sprint/">SEO Growth Sprint</a> instead.</li>
+                        <li>You need only paid ads or only SEO, with no interest in coordinating the two.</li>
                     </ul>
                 </div>
             </div>
@@ -206,8 +235,73 @@ get_header();
                 </summary>
                 <p class="mt-3 text-sm text-slate-500 leading-relaxed">One team means your ad spend and your organic strategy point at the same keywords and the same product pages, instead of two agencies working from different playbooks.</p>
             </details>
+
+            <details class="group border-b border-slate-200 py-5">
+                <summary class="flex justify-between items-center gap-4 cursor-pointer font-bold text-slate-900 list-none">
+                    How much does the package cost after the free audit month?
+                    <i class="fas fa-chevron-down text-blue-600 text-sm transition group-open:rotate-180"></i>
+                </summary>
+                <p class="mt-3 text-sm text-slate-500 leading-relaxed">Pricing depends on your catalog size and current ad spend, so we quote it after the audit rather than posting a one-size-fits-all number. You'll see the exact figure before you're asked to commit to anything.</p>
+            </details>
+
+            <details class="group border-b border-slate-200 py-5">
+                <summary class="flex justify-between items-center gap-4 cursor-pointer font-bold text-slate-900 list-none">
+                    What if I already have an in-house marketer or a freelancer?
+                    <i class="fas fa-chevron-down text-blue-600 text-sm transition group-open:rotate-180"></i>
+                </summary>
+                <p class="mt-3 text-sm text-slate-500 leading-relaxed">That's fine &mdash; we can work alongside an in-house person on execution capacity (ads management, technical SEO fixes) while they stay the point of contact for brand and strategy.</p>
+            </details>
+
+            <details class="group border-b border-slate-200 py-5">
+                <summary class="flex justify-between items-center gap-4 cursor-pointer font-bold text-slate-900 list-none">
+                    Do you work with stores outside the US?
+                    <i class="fas fa-chevron-down text-blue-600 text-sm transition group-open:rotate-180"></i>
+                </summary>
+                <p class="mt-3 text-sm text-slate-500 leading-relaxed">Yes. The SEO and ads work isn't geography-limited; we've run this package for stores shipping internationally and domestically.</p>
+            </details>
+
+            <details class="group border-b border-slate-200 py-5">
+                <summary class="flex justify-between items-center gap-4 cursor-pointer font-bold text-slate-900 list-none">
+                    What happens if I want to cancel after the free month?
+                    <i class="fas fa-chevron-down text-blue-600 text-sm transition group-open:rotate-180"></i>
+                </summary>
+                <p class="mt-3 text-sm text-slate-500 leading-relaxed">You keep the audit and roadmap either way &mdash; there's no clawback on the free month, and no cancellation fee if you decide not to continue.</p>
+            </details>
         </div>
     </section>
+
+    <script type="application/ld+json" class="csic-shopify-seo-ads-faq-schema">
+    <?php
+    $csic_shopify_faqs = array(
+        array( 'q' => 'Is the 30-day audit really free?', 'a' => "We don't bill a retainer during your first 30 days — that month is the audit and roadmap, on us." ),
+        array( 'q' => 'Do I need to already be running ads?', 'a' => 'No. If you\'re not running ads yet, the audit includes a recommended paid strategy instead of reviewing an existing account.' ),
+        array( 'q' => 'Do I have to sign a long contract?', 'a' => 'No. After the free audit month, the package runs month-to-month — no long-term lock-in.' ),
+        array( 'q' => 'Why bundle SEO and Ads instead of hiring separately?', 'a' => 'One team means your ad spend and your organic strategy point at the same keywords and the same product pages, instead of two agencies working from different playbooks.' ),
+        array( 'q' => 'How much does the package cost after the free audit month?', 'a' => "Pricing depends on your catalog size and current ad spend, so we quote it after the audit rather than posting a one-size-fits-all number. You'll see the exact figure before you're asked to commit to anything." ),
+        array( 'q' => 'What if I already have an in-house marketer or a freelancer?', 'a' => "That's fine — we can work alongside an in-house person on execution capacity (ads management, technical SEO fixes) while they stay the point of contact for brand and strategy." ),
+        array( 'q' => 'Do you work with stores outside the US?', 'a' => "Yes. The SEO and ads work isn't geography-limited; we've run this package for stores shipping internationally and domestically." ),
+        array( 'q' => 'What happens if I want to cancel after the free month?', 'a' => "You keep the audit and roadmap either way — there's no clawback on the free month, and no cancellation fee if you decide not to continue." ),
+    );
+    $csic_shopify_faq_schema = array(
+        '@context'   => 'https://schema.org',
+        '@type'      => 'FAQPage',
+        'mainEntity' => array_map(
+            function ( $faq ) {
+                return array(
+                    '@type'          => 'Question',
+                    'name'           => $faq['q'],
+                    'acceptedAnswer' => array(
+                        '@type' => 'Answer',
+                        'text'  => $faq['a'],
+                    ),
+                );
+            },
+            $csic_shopify_faqs
+        ),
+    );
+    echo wp_json_encode( $csic_shopify_faq_schema );
+    ?>
+    </script>
 
 </div>
 
