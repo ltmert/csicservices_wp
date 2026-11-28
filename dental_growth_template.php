@@ -257,7 +257,7 @@ Template Name: Dentist SEO Landing
             <div class="border-2 border-primary rounded-3xl p-10 text-center shadow-2xl bg-white relative">
                 <span class="absolute -top-4 left-1/2 -translate-x-1/2 bg-primary text-white text-[10px] font-bold px-6 py-2 rounded-full uppercase tracking-widest">Authority Tier</span>
                 
-                <div class="text-5xl font-black mt-8 mb-2 text-gray-900">$2,500<span class="text-lg text-gray-400 font-medium">/mo</span></div>
+                <div class="text-3xl font-black mt-8 mb-2 text-gray-900">Custom Pricing</div>
 
                 <h3 class="font-bold mb-8 text-xl">Complete Growth Partnership</h3>
                 <ul class="text-left space-y-4 mb-10 text-sm text-gray-600">
