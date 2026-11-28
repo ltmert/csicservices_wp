@@ -70,9 +70,9 @@
         <div class="col-span-2">
             <div class="text-white text-xl font-bold mb-4 uppercase tracking-tighter">CSIC SERVICES</div>
             <p class="text-sm leading-relaxed max-w-sm">
-                Headquartered in Kennesaw, GA, serving high-growth brands globally. 
-                We provide the technical infrastructure and performance marketing needed to 
-                dominate complex digital markets.
+                Headquartered in Kennesaw, GA, serving law firms across Atlanta and the state of Georgia.
+                We provide the technical infrastructure and performance marketing needed to
+                compete in local legal search.
             </p>
         </div>
 
