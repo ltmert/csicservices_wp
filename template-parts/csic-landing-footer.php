@@ -18,7 +18,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 
 $csic_footer_blurb = ! empty( $args['blurb'] )
 	? $args['blurb']
-	: 'Headquartered in Kennesaw, GA, serving high-growth brands globally. We provide the technical infrastructure and performance marketing needed to dominate complex digital markets.';
+	: 'Headquartered in Kennesaw, GA, serving businesses across Atlanta and the state of Georgia. We provide the technical infrastructure and performance marketing needed to compete in local digital markets.';
 ?>
 <!-- Footer -->
 <footer class="bg-gray-900 text-gray-400 py-12 border-t border-gray-800">
@@ -47,6 +47,10 @@ $csic_footer_blurb = ! empty( $args['blurb'] )
             <div class="relative inline-block text-left w-full">
                 <select onchange="if (this.value) window.location.href=this.value;" class="bg-gray-800 text-gray-200 text-xs rounded border border-gray-700 p-2.5 w-full focus:outline-none focus:ring-1 focus:ring-blue-500">
                     <option value="">Jump to a Campaign Page...</option>
+                    <option value="/atlanta-seo-company/">Atlanta SEO</option>
+                    <option value="/dental-seo-services/">Dental SEO</option>
+                    <option value="/healthcare-seo-services/">Healthcare SEO</option>
+                    <option value="/law-firm-seo-services/">Law Firm SEO</option>
                     <option value="/csic-dental-firm-seo-growth/">Dentist SEO Campaign</option>
                     <option value="/csic-law-firm-seo-growth/">Law Firm SEO Campaign</option>
                     <option value="/salesforce-engineering-on-shore-admin-custom-ui/">Salesforce Admin Integration</option>

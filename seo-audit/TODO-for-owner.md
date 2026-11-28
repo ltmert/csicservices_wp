@@ -73,6 +73,31 @@ Every one of the 6 service-vertical pages (Atlanta SEO, dental, healthcare, webs
 ## Found, flagged, not touched
 - [ ] `template-law-seo.php` has an unsourced stat: "Why 90% of Law Firms Fail to Rank" — same category as the pull quote (no source for that number). Not in the original Phase 2 list, so I didn't touch it; flagging since it's the same kind of claim.
 - [ ] Old `/csic-dental-firm-seo-growth/` and `/csic-law-firm-seo-growth/` pages still have their own placeholder issues (stray "/ Name Email" field, dead-anchor check) not yet revisited after the WPForms CSS fix above — worth a quick re-check now that the label bug is fixed, since some of what the original audit saw may simply disappear.
+---
+
+# seo-fixes-2 — Before/After (2026-11-28)
+
+Branch `seo-fixes-2` off `seo-fixes` (which is now merged into `main` — PR #16). Backup: `seo-audit/backups/phase3-pages-2026-11-28.xml` (all 6 service pages, taken before this round's edits).
+
+**Live now (DB/content changes via wp-cli):**
+1. Removed the duplicate empty "Frequently Asked Questions" heading from `/atlanta-seo-company/`'s content (the real one comes from the template's FAQ section — before: two headings, after: one).
+2. Removed the "Law Firm SEO" item from the global Footer Menu (was showing on every page incl. dental/reputation, where it was irrelevant — before: present site-wide, after: gone, footer nav consistent again).
+3. Set a reputation-specific hero-bullet override on `/reputation-management-atlanta/` ("Review monitoring & response" instead of "Technical SEO audit & fixes") — **inert until the code below deploys** (see note).
+
+**On branch, not live yet (needs merge to `main` to deploy):**
+4. Homepage "Industries We Specialize In": before — 3 pills, 2 pointing at the old `/csic-law-firm-seo-growth/` and `/csic-dental-firm-seo-growth/` pages plus one at the new law page; after — 3 full cards (Law/Dental/Healthcare) pointing only at the new pages, old-growth-page links removed from the homepage.
+5. New homepage "More Ways We Help" pill row: `/atlanta-seo-company/`, `/website-design-atlanta/`, `/reputation-management-atlanta/`, `/atlanta-ppc-company/` (before: none of these were linked from the homepage).
+6. Footer "Niche Campaigns" dropdown: before — 3 options (old dental/law growth pages + Salesforce, all still returning 200); after — 4 new options added (Atlanta SEO, Dental SEO, Healthcare SEO, Law Firm SEO → new pages) alongside the existing ones, none removed.
+7. "serving high-growth brands globally" → Atlanta/Georgia-focused wording, in both `csic_legal_template.php` and `template-parts/csic-landing-footer.php` (the homepage and 3 old isolated templates use the latter).
+8. template-service.php's hero "What's Included" bullets are now per-page overridable (`csic_hero_bullets` postmeta) — this is what reputation's override from #3 depends on.
+
+**Checked, already correct — no change made:**
+9. `#audit` anchor: confirmed live on all 6 pages — the "Request Strategy" button's `href="#audit"` already matches a real `<section id="audit">` on every one. Nothing was broken here.
+10. Rank Math/schema: confirmed live on all 6 pages — `Service` and `FAQPage` JSON-LD both present (via this theme's own schema code from the `seo-fixes` PR, not Rank Math's native schema builder, but functionally equivalent and already deployed).
+
+## Still needs a merge
+Items 4–8 above only take visual effect once `seo-fixes-2` is merged to `main` (same deploy-on-push setup as before). Say when you want that pushed/merged.
+
 ## Done (owner's 4 follow-up decisions, 2026-11-28)
 - [x] **Noindex applied** to `/csic-dental-firm-seo-growth/` (5526) and `/csic-law-firm-seo-growth/` (5522) via `rank_math_robots` postmeta. Confirmed live: `<meta name="robots" content="follow, noindex"/>` on both. Internal links/dropdown entries left as-is (noindex doesn't break them as PPC landing pages, and you can still run ads to them).
 - [x] **"Why 90% of Law Firms Fail to Rank"** → "Why Most Law Firms Fail to Rank" (`template-law-seo.php`).

@@ -57,10 +57,21 @@ get_header(); ?>
                         <div class="flex items-center justify-between mb-8">
                             <div class="text-xs font-black text-slate-400 uppercase tracking-widest">What's Included</div>
                         </div>
+                        <?php
+                        $csic_hero_bullets = array(
+                            'Technical SEO audit &amp; fixes',
+                            'Local search &amp; Google Business Profile',
+                            'Monthly reporting, no long-term lock-in',
+                        );
+                        $csic_hero_bullets_override = json_decode( (string) get_post_meta( get_the_ID(), 'csic_hero_bullets', true ), true );
+                        if ( is_array( $csic_hero_bullets_override ) && ! empty( $csic_hero_bullets_override ) ) {
+                            $csic_hero_bullets = $csic_hero_bullets_override;
+                        }
+                        ?>
                         <ul class="space-y-4 text-sm text-slate-600">
-                            <li class="flex items-start gap-3"><i class="fa fa-check text-blue-600 mt-1"></i><span>Technical SEO audit &amp; fixes</span></li>
-                            <li class="flex items-start gap-3"><i class="fa fa-check text-blue-600 mt-1"></i><span>Local search &amp; Google Business Profile</span></li>
-                            <li class="flex items-start gap-3"><i class="fa fa-check text-blue-600 mt-1"></i><span>Monthly reporting, no long-term lock-in</span></li>
+                            <?php foreach ( $csic_hero_bullets as $csic_hero_bullet ) : ?>
+                                <li class="flex items-start gap-3"><i class="fa fa-check text-blue-600 mt-1"></i><span><?php echo wp_kses_post( $csic_hero_bullet ); ?></span></li>
+                            <?php endforeach; ?>
                         </ul>
                     </div>
                 </div>

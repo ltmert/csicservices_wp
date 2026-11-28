@@ -265,17 +265,57 @@
             </div>
 
             <!-- Industries We Serve -->
+            <div class="mt-16">
+                <p class="text-xs font-black text-gray-400 uppercase tracking-widest mb-6 text-center">Industries We Specialize In</p>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="p-8 border border-gray-100 rounded-2xl hover:shadow-xl transition group bg-gray-50">
+                        <div class="w-14 h-14 bg-blue-100 text-primary flex items-center justify-center rounded-xl mb-6 group-hover:bg-primary group-hover:text-white transition">
+                            <i class="fas fa-gavel text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3">Law Firms</h3>
+                        <p class="text-gray-600 text-sm mb-4">Technical SEO and practice-area pages built around how clients actually search for an attorney.</p>
+                        <a href="<?php echo esc_url( home_url( '/law-firm-seo-services/' ) ); ?>" class="text-xs font-black text-primary uppercase tracking-widest hover:opacity-75 transition text-decoration-none">
+                            See Law Firm SEO Services <i class="fas fa-arrow-right ml-1"></i>
+                        </a>
+                    </div>
+                    <div class="p-8 border border-gray-100 rounded-2xl hover:shadow-xl transition group bg-gray-50">
+                        <div class="w-14 h-14 bg-blue-100 text-primary flex items-center justify-center rounded-xl mb-6 group-hover:bg-primary group-hover:text-white transition">
+                            <i class="fas fa-tooth text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3">Dental Practices</h3>
+                        <p class="text-gray-600 text-sm mb-4">Google Business Profile and site fixes built specifically around new-patient search behavior.</p>
+                        <a href="<?php echo esc_url( home_url( '/dental-seo-services/' ) ); ?>" class="text-xs font-black text-primary uppercase tracking-widest hover:opacity-75 transition text-decoration-none">
+                            See Dental SEO Services <i class="fas fa-arrow-right ml-1"></i>
+                        </a>
+                    </div>
+                    <div class="p-8 border border-gray-100 rounded-2xl hover:shadow-xl transition group bg-gray-50">
+                        <div class="w-14 h-14 bg-blue-100 text-primary flex items-center justify-center rounded-xl mb-6 group-hover:bg-primary group-hover:text-white transition">
+                            <i class="fas fa-stethoscope text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3">Healthcare Practices</h3>
+                        <p class="text-gray-600 text-sm mb-4">E-E-A-T-ready technical SEO for medical practices, built by people who also build the sites.</p>
+                        <a href="<?php echo esc_url( home_url( '/healthcare-seo-services/' ) ); ?>" class="text-xs font-black text-primary uppercase tracking-widest hover:opacity-75 transition text-decoration-none">
+                            See Healthcare SEO Services <i class="fas fa-arrow-right ml-1"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- More Services -->
             <div class="mt-16 text-center">
-                <p class="text-xs font-black text-gray-400 uppercase tracking-widest mb-4">Industries We Specialize In</p>
+                <p class="text-xs font-black text-gray-400 uppercase tracking-widest mb-4">More Ways We Help</p>
                 <div class="flex flex-wrap justify-center gap-4">
-                    <a href="<?php echo esc_url( home_url( '/csic-law-firm-seo-growth/' ) ); ?>" class="px-5 py-2 rounded-full border border-gray-200 text-sm font-semibold text-gray-700 hover:border-primary hover:text-primary transition text-decoration-none">
-                        Law Firm SEO
+                    <a href="<?php echo esc_url( home_url( '/atlanta-seo-company/' ) ); ?>" class="px-5 py-2 rounded-full border border-gray-200 text-sm font-semibold text-gray-700 hover:border-primary hover:text-primary transition text-decoration-none">
+                        Atlanta SEO
                     </a>
-                    <a href="<?php echo esc_url( home_url( '/csic-dental-firm-seo-growth/' ) ); ?>" class="px-5 py-2 rounded-full border border-gray-200 text-sm font-semibold text-gray-700 hover:border-primary hover:text-primary transition text-decoration-none">
-                        Dental SEO
+                    <a href="<?php echo esc_url( home_url( '/website-design-atlanta/' ) ); ?>" class="px-5 py-2 rounded-full border border-gray-200 text-sm font-semibold text-gray-700 hover:border-primary hover:text-primary transition text-decoration-none">
+                        Website Design
                     </a>
-                    <a href="<?php echo esc_url( home_url( '/law-firm-seo-services/' ) ); ?>" class="px-5 py-2 rounded-full border border-gray-200 text-sm font-semibold text-gray-700 hover:border-primary hover:text-primary transition text-decoration-none">
-                        Law Firm SEO Services
+                    <a href="<?php echo esc_url( home_url( '/reputation-management-atlanta/' ) ); ?>" class="px-5 py-2 rounded-full border border-gray-200 text-sm font-semibold text-gray-700 hover:border-primary hover:text-primary transition text-decoration-none">
+                        Reputation Management
+                    </a>
+                    <a href="<?php echo esc_url( home_url( '/atlanta-ppc-company/' ) ); ?>" class="px-5 py-2 rounded-full border border-gray-200 text-sm font-semibold text-gray-700 hover:border-primary hover:text-primary transition text-decoration-none">
+                        Atlanta PPC
                     </a>
                 </div>
             </div>

@@ -659,6 +659,26 @@ function csic_register_faq_meta() {
 			},
 		)
 	);
+
+	/**
+	 * Optional per-page override for template-service.php's "What's
+	 * Included" hero bullets (a JSON array of up to 3 strings). Absent on
+	 * every page until a specific page needs bullets that don't match the
+	 * generic SEO-audit/local-search/reporting defaults -- e.g. reputation
+	 * management, where "Technical SEO audit & fixes" doesn't fit.
+	 */
+	register_post_meta(
+		'page',
+		'csic_hero_bullets',
+		array(
+			'type'          => 'string',
+			'single'        => true,
+			'show_in_rest'  => true,
+			'auth_callback' => function () {
+				return current_user_can( 'edit_pages' );
+			},
+		)
+	);
 }
 add_action( 'init', 'csic_register_faq_meta' );
 
