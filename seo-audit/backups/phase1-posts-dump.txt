@@ -1,0 +1,226 @@
+*************************** 1. row ***************************
+                   ID: 6224
+          post_author: 4
+            post_date: 2026-11-28 00:50:53
+        post_date_gmt: 2026-11-28 00:50:53
+         post_content: <p>If you're comparing Atlanta SEO companies, most pitches sound the same: "rankings," "traffic," "page one." We take a different starting point. Before we touch content or links, we run a technical audit of your site &mdash; crawl errors, Core Web Vitals, schema, indexation &mdash; because no amount of content fixes a site Google can't crawl or trust. That's the difference between an <strong>SEO agency in Atlanta</strong> that sells reports and one that fixes the underlying engineering.</p>
+
+<p>CSIC Services is based in Kennesaw, GA, and works with businesses across the Atlanta metro &mdash; from Roswell and Chamblee to Alpharetta and the city core. We're not a generalist marketing shop that added "SEO services" to a list of offerings; our background is technical (Shopify, WordPress, Salesforce integrations), which means the <strong>local SEO</strong> and <strong>Georgia SEO</strong> work we do is backed by people who can actually read your site's code, not just your analytics dashboard.</p>
+
+<h2>What an Atlanta SEO Company Should Actually Be Doing</h2>
+<p>A lot of "SEO consultant Atlanta" engagements amount to a monthly blog post and a backlink spreadsheet. That can move the needle for a brand-new site with zero technical debt, but most businesses that come to us already have a site with real problems underneath: duplicate title tags, orphaned pages, slow Core Web Vitals scores, missing or broken schema, or a Google Business Profile that was set up once in 2019 and never touched again. We fix those first, because content built on top of a broken foundation rarely outranks a competitor with a clean one.</p>
+
+<h2>Our Process</h2>
+<ol>
+    <li><strong>Technical &amp; competitive audit.</strong> We crawl your site, check Core Web Vitals, review existing schema and indexation, and run a gap analysis against the Atlanta competitors already outranking you for your target terms.</li>
+    <li><strong>Fix the foundation.</strong> Technical SEO issues, site speed, mobile usability, and structured data get resolved before any new content goes live &mdash; this is the step most agencies skip.</li>
+    <li><strong>Local &amp; content build-out.</strong> Google Business Profile optimization, location-specific pages where they make sense, and content built around terms your actual customers search, not just what ranks easiest.</li>
+    <li><strong>Measure against revenue, not vanity metrics.</strong> We track ranking movement, but the number that matters is qualified leads and, ultimately, revenue attributable to organic search.</li>
+</ol>
+
+<p>If you run an e-commerce business on Shopify, our <a href="https://csicservices.com/shopify-seo-ads/">Shopify SEO &amp; Ads package</a> folds this same technical-first approach into a platform-specific package. If you want a lower-commitment starting point, our <a href="https://csicservices.com/seo-growth-sprint/">SEO Growth Sprint</a> is a focused, time-boxed engagement rather than an open-ended retainer.</p>
+
+<p>We also work by submarket rather than treating "Atlanta" as one undifferentiated area &mdash; see our breakdowns for <a href="https://csicservices.com/roswell-seo-dominates-north-atlanta-market/">Roswell</a> and <a href="https://csicservices.com/chamblee-seo-company-data-driven-growth/">Chamblee</a> if your business serves a specific part of the metro.</p>
+           post_title: Atlanta SEO Company | Technical, Data-Driven SEO Agency
+         post_excerpt: 
+          post_status: publish
+       comment_status: closed
+          ping_status: closed
+        post_password: 
+            post_name: atlanta-seo-company
+              to_ping: 
+               pinged: 
+        post_modified: 2026-11-28 00:51:00
+    post_modified_gmt: 2026-11-28 00:51:00
+post_content_filtered: 
+          post_parent: 0
+                 guid: https://csicservices.com/?page_id=6224
+           menu_order: 0
+            post_type: page
+       post_mime_type: 
+        comment_count: 0
+*************************** 2. row ***************************
+                   ID: 6225
+          post_author: 4
+            post_date: 2026-11-28 00:50:50
+        post_date_gmt: 2026-11-28 00:50:50
+         post_content: <p>Most prospective patients pick a dentist from the first three results on Google Maps, not from an ad. If your practice isn't in that local pack for terms like "dentist near me" or "[your city] dentist," a <strong>dental SEO company</strong> isn't a nice-to-have &mdash; it's the single highest-leverage marketing channel available to you.</p>
+
+<p>CSIC Services provides <strong>dental SEO services</strong> built around the two things that actually move new-patient volume: your Google Business Profile ranking in the local map pack, and your website's ability to convert that visibility into booked appointments. We don't promise a specific ranking position (no ethical <strong>dental SEO expert</strong> can guarantee that), but we do commit to a clear, auditable process.</p>
+
+<h2>What's Included</h2>
+<ul>
+    <li><strong>Google Business Profile optimization</strong> &mdash; categories, services list, photos, review response cadence, and the on-profile signals Google weighs for local pack placement.</li>
+    <li><strong>On-site technical SEO</strong> &mdash; page speed, mobile usability, and schema markup (Dentist/MedicalBusiness structured data) so Google understands what your practice offers and where.</li>
+    <li><strong>Location and service-page structure</strong> &mdash; if you have multiple offices or treat specific high-value procedures (implants, Invisalign, pediatric), those need dedicated pages, not buried paragraphs on a single "services" page.</li>
+    <li><strong>Review generation support</strong> &mdash; review volume and recency are a direct local-ranking factor, so this isn't optional polish.</li>
+</ul>
+
+<h2>Our Process</h2>
+<ol>
+    <li><strong>Local visibility audit.</strong> We check your current map-pack position for your core procedures and compare your Google Business Profile against the practices currently outranking you.</li>
+    <li><strong>Technical cleanup.</strong> Site speed, mobile experience, and schema markup get fixed first.</li>
+    <li><strong>Content and page structure.</strong> We build or restructure service pages around what patients actually search, not generic dental copy.</li>
+    <li><strong>Ongoing local signals.</strong> Review response, citation consistency, and profile updates on a regular cadence &mdash; local SEO degrades without maintenance.</li>
+</ol>
+
+<p>This is a different engagement from our existing <a href="https://csicservices.com/csic-dental-firm-seo-growth/">dental growth campaign page</a>, which covers broader practice-growth strategy; this page is specifically about the SEO and local-search mechanics of getting found by new patients.</p>
+
+<p>Not sure where you stand today? Start with a <a href="https://csicservices.com/get-audit/">free growth audit</a> and we'll tell you exactly what's holding your local rankings back before you commit to anything.</p>
+           post_title: Dental SEO Services | Dental SEO Company
+         post_excerpt: 
+          post_status: publish
+       comment_status: closed
+          ping_status: closed
+        post_password: 
+            post_name: dental-seo-services
+              to_ping: 
+               pinged: 
+        post_modified: 2026-11-28 00:51:00
+    post_modified_gmt: 2026-11-28 00:51:00
+post_content_filtered: 
+          post_parent: 0
+                 guid: https://csicservices.com/?page_id=6225
+           menu_order: 0
+            post_type: page
+       post_mime_type: 
+        comment_count: 0
+*************************** 3. row ***************************
+                   ID: 6226
+          post_author: 4
+            post_date: 2026-11-28 00:50:43
+        post_date_gmt: 2026-11-28 00:50:43
+         post_content: <p>Healthcare search is unforgiving on technical quality. Google holds medical and health-related sites to a higher bar &mdash; what the industry calls YMYL ("Your Money or Your Life") content &mdash; which means thin pages, missing author credentials, and weak site architecture hurt a medical practice's rankings more than they'd hurt an average local business. A <strong>healthcare SEO company</strong> that doesn't understand that distinction will burn your budget on tactics that work for restaurants but not for providers.</p>
+
+<p>CSIC Services works with medical practices across the Atlanta metro as a <strong>healthcare SEO consultant</strong> focused on the two things Google actually weighs for medical queries: demonstrable expertise/trust signals, and a technically sound, fast, mobile-usable site. Whether you run a single-provider practice or a multi-location group, the fundamentals are the same.</p>
+
+<h2>What's Included</h2>
+<ul>
+    <li><strong>Technical &amp; E-E-A-T audit</strong> &mdash; site speed, mobile usability, author/provider credential markup, and MedicalBusiness/Physician schema.</li>
+    <li><strong>Google Business Profile management</strong> for every location, with the categories and service listings that match how patients actually search.</li>
+    <li><strong>Service-line page structure</strong> &mdash; each specialty or condition you treat needs its own page built around real patient search intent, not a shared "services" list.</li>
+    <li><strong>Local and map-pack optimization</strong>, since most <strong>medical practice SEO</strong> conversions start with a local, near-me style search.</li>
+</ul>
+
+<h2>Our Process</h2>
+<ol>
+    <li><strong>Audit.</strong> We review your current technical health, Google Business Profile standing, and how you compare to the practices currently ranking above you for your core service lines.</li>
+    <li><strong>Fix the technical foundation.</strong> Speed, mobile experience, and schema markup first &mdash; this is where most healthcare sites lose the most ground.</li>
+    <li><strong>Build out service-line content.</strong> Dedicated, well-structured pages for each specialty/condition, written for the patient doing the searching.</li>
+    <li><strong>Maintain local signals.</strong> Review response, profile freshness, and citation consistency on an ongoing basis.</li>
+</ul>
+
+<p>If your practice serves a specific vertical we also work in &mdash; dental is the most common &mdash; see our dedicated <a href="https://csicservices.com/dental-seo-services/">dental SEO services</a> page for that specific approach.</p>
+
+<p>Want a clear picture of where your site stands before committing to anything? Start with a <a href="https://csicservices.com/get-audit/">free growth audit</a>.</p>
+           post_title: Healthcare SEO Services | Healthcare SEO Company
+         post_excerpt: 
+          post_status: publish
+       comment_status: closed
+          ping_status: closed
+        post_password: 
+            post_name: healthcare-seo-services
+              to_ping: 
+               pinged: 
+        post_modified: 2026-11-28 00:50:56
+    post_modified_gmt: 2026-11-28 00:50:56
+post_content_filtered: 
+          post_parent: 0
+                 guid: https://csicservices.com/?page_id=6226
+           menu_order: 0
+            post_type: page
+       post_mime_type: 
+        comment_count: 0
+*************************** 4. row ***************************
+                   ID: 6227
+          post_author: 4
+            post_date: 2026-11-28 00:50:25
+        post_date_gmt: 2026-11-28 00:50:25
+         post_content: <p>A lot of <strong>web design &amp; SEO services</strong> are sold as two separate line items by two separate teams who don't talk to each other &mdash; a designer builds something that looks good, then an SEO team gets handed a site that's slow, poorly structured, and hard to rank. We build both together, which is only possible because we're the same technical team doing the development work (Shopify, WordPress) and the SEO work.</p>
+
+<p>If you're searching for <strong>Georgia web design</strong> or a <strong>web development agency in Atlanta</strong>, the real question to ask any vendor is: who's responsible for whether this site actually ranks once it launches? With a lot of agencies, the answer is "nobody" &mdash; design and SEO are separate contracts with separate incentives. With us, it's one team, which means Core Web Vitals, schema, clean URL structure, and mobile performance are design requirements from day one, not a cleanup project six months after launch.</p>
+
+<h2>Website Development &amp; SEO Services, Combined</h2>
+<ul>
+    <li><strong>WordPress and Shopify development</strong> &mdash; custom builds, not a generic template with your logo swapped in.</li>
+    <li><strong>Technical SEO built in from the start</strong> &mdash; site speed, schema markup, clean information architecture, and mobile usability as launch requirements, not a post-launch audit.</li>
+    <li><strong>Content structure planned around search intent</strong>, so the pages you launch with are built to rank, not just to look good in a portfolio.</li>
+    <li><strong>Ongoing technical maintenance</strong> so performance doesn't degrade as plugins, content, and traffic grow.</li>
+</ul>
+
+<h2>Our Process</h2>
+<ol>
+    <li><strong>Discovery &amp; keyword/IA planning.</strong> We map your site's structure around what your customers actually search for, before any design work starts.</li>
+    <li><strong>Design &amp; build.</strong> Development on WordPress or Shopify, with performance budgets (page speed, Core Web Vitals) treated as hard requirements.</li>
+    <li><strong>Technical SEO implementation.</strong> Schema, redirects (if migrating from an existing site), analytics, and search console setup before launch.</li>
+    <li><strong>Post-launch monitoring.</strong> We track technical health and indexation in the weeks after launch, when most preventable SEO damage happens.</li>
+</ol>
+
+<p>If you're running or considering a Shopify store specifically, our <a href="https://csicservices.com/shopify-seo-ads/">Shopify SEO &amp; Ads package</a> is the more specialized version of this offer for e-commerce.</p>
+
+<p>Already have a site and just need the SEO side fixed? Start with a <a href="https://csicservices.com/get-audit/">free growth audit</a> instead of a full rebuild.</p>
+           post_title: Website Design Atlanta | Web Development & SEO Services
+         post_excerpt: 
+          post_status: publish
+       comment_status: closed
+          ping_status: closed
+        post_password: 
+            post_name: website-design-atlanta
+              to_ping: 
+               pinged: 
+        post_modified: 2026-11-28 00:50:29
+    post_modified_gmt: 2026-11-28 00:50:29
+post_content_filtered: 
+          post_parent: 0
+                 guid: https://csicservices.com/?page_id=6227
+           menu_order: 0
+            post_type: page
+       post_mime_type: 
+        comment_count: 0
+*************************** 5. row ***************************
+                   ID: 6228
+          post_author: 4
+            post_date: 2026-11-28 00:48:54
+        post_date_gmt: 2026-11-28 00:48:54
+         post_content: <p>Atlanta consumers check reviews before they call a plumber, book a dentist, or hire an attorney &mdash; a single unaddressed negative result on page one of Google can quietly redirect business to a competitor. <strong>Reputation management companies in Atlanta</strong> exist for exactly this reason, but a lot of them sell either pure review-generation software or legal threats against negative reviews. Neither fixes the underlying SEO problem of a bad result actually ranking.</p>
+
+<p>CSIC Services treats reputation management as a search problem first: monitoring what's actually showing up for your brand name across Google, Google Business Profile, and the major review platforms (Yelp, industry-specific directories), then combining review generation with SEO work to make sure accurate, positive information outranks the rest.</p>
+
+<h2>What's Included</h2>
+<ul>
+    <li><strong>Review monitoring and response</strong> across Google Business Profile and relevant review platforms, so negative reviews get addressed quickly instead of sitting unanswered.</li>
+    <li><strong>Review generation</strong> &mdash; a steady, compliant flow of new reviews from real customers, since review volume and recency are themselves a ranking factor.</li>
+    <li><strong>SEO work on your own properties</strong> so your website, Google Business Profile, and legitimate press/mentions are positioned to rank ahead of lower-quality or outdated results.</li>
+    <li><strong>Ongoing monitoring</strong> for new mentions of your brand, rather than a one-time cleanup.</li>
+</ul>
+
+<h2>Our Process</h2>
+<ol>
+    <li><strong>Reputation audit.</strong> We check what currently ranks for your brand name and key service terms, across Google, Google Business Profile, and relevant review sites &mdash; serving businesses across Buckhead, Midtown, Alpharetta, and the broader metro.</li>
+    <li><strong>Response &amp; cleanup.</strong> We address unresponded reviews and flag anything that violates a platform's own policies for removal.</li>
+    <li><strong>Review generation setup.</strong> A compliant, ongoing process for asking satisfied customers to leave reviews, rather than a one-time push.</li>
+    <li><strong>SEO reinforcement.</strong> We strengthen your own site and profile so accurate, current information outranks outdated or inaccurate results over time.</li>
+</ol>
+
+<p>This isn't a guarantee that any specific negative result disappears &mdash; no legitimate agency can promise that outcome. What we commit to is a clear process for monitoring, responding, and strengthening your own search presence over time.</p>
+
+<p>Want to know where you stand today? Start with a <a href="https://csicservices.com/get-audit/">free growth audit</a>, or see our broader <a href="https://csicservices.com/atlanta-seo-company/">Atlanta SEO</a> work if reputation is one piece of a bigger visibility problem.</p>
+           post_title: Reputation Management Atlanta | Review & SEO Defense
+         post_excerpt: 
+          post_status: publish
+       comment_status: closed
+          ping_status: closed
+        post_password: 
+            post_name: reputation-management-atlanta
+              to_ping: 
+               pinged: 
+        post_modified: 2026-11-28 00:48:56
+    post_modified_gmt: 2026-11-28 00:48:56
+post_content_filtered: 
+          post_parent: 0
+                 guid: https://csicservices.com/?page_id=6228
+           menu_order: 0
+            post_type: page
+       post_mime_type: 
+        comment_count: 0
+

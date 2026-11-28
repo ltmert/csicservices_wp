@@ -1,0 +1,261 @@
+*************************** 1. row ***************************
+   meta_id: 43888
+   post_id: 6224
+  meta_key: rank_math_internal_links_processed
+meta_value: 1
+*************************** 2. row ***************************
+   meta_id: 43889
+   post_id: 6224
+  meta_key: _wp_page_template
+meta_value: template-service.php
+*************************** 3. row ***************************
+   meta_id: 43890
+   post_id: 6224
+  meta_key: csic_faq_json
+meta_value: [
+  {"question": "How long does it take to see results from an Atlanta SEO company?", "answer": "Technical fixes (crawl errors, speed, schema) can show up in Google Search Console within weeks. Competitive ranking movement for commercial terms in the Atlanta market typically takes 3–6 months, depending on how competitive your specific keyword set is and how much technical debt your site is carrying when we start."},
+  {"question": "Do you work with businesses outside the Atlanta metro?", "answer": "Our local SEO specialty is Atlanta and the broader Georgia market, but the technical SEO, Shopify, and WordPress work we do isn't geography-limited — we work with e-commerce and service businesses nationally."},
+  {"question": "What makes CSIC different from other SEO agencies in Atlanta?", "answer": "Most agencies outsource or templatize technical work. Our background is in engineering — Shopify development, WordPress, Salesforce integrations — so the technical SEO work (site speed, schema, crawlability) is done by people who build sites, not just audit them."},
+  {"question": "Do you require a long-term contract?", "answer": "No. We offer both ongoing retainer engagements and shorter, scoped engagements like the SEO Growth Sprint for businesses that want a defined start and end point before committing further."},
+  {"question": "Can you help if my site already has an SEO agency or was recently redesigned?", "answer": "Yes — a technical audit is often most valuable right after a redesign or agency transition, since that's when broken redirects, lost schema, and crawl issues are most likely to have been introduced."}
+]
+
+*************************** 4. row ***************************
+   meta_id: 43903
+   post_id: 6224
+  meta_key: rank_math_title
+meta_value: Atlanta SEO Company | Technical SEO Agency | CSIC
+*************************** 5. row ***************************
+   meta_id: 43904
+   post_id: 6224
+  meta_key: rank_math_description
+meta_value: Atlanta SEO company focused on technical SEO, local search, and measurable growth. Kennesaw, GA based. Get a free audit today.
+*************************** 6. row ***************************
+   meta_id: 43923
+   post_id: 6224
+  meta_key: _edit_lock
+meta_value: 1795827150:3
+*************************** 7. row ***************************
+   meta_id: 43929
+   post_id: 6224
+  meta_key: rank_math_seo_score
+meta_value: 11
+*************************** 8. row ***************************
+   meta_id: 43934
+   post_id: 6224
+  meta_key: _edit_last
+meta_value: 3
+*************************** 9. row ***************************
+   meta_id: 43935
+   post_id: 6224
+  meta_key: rank_math_analytic_object_id
+meta_value: 161
+*************************** 10. row ***************************
+   meta_id: 43891
+   post_id: 6225
+  meta_key: rank_math_internal_links_processed
+meta_value: 1
+*************************** 11. row ***************************
+   meta_id: 43892
+   post_id: 6225
+  meta_key: _wp_page_template
+meta_value: template-service.php
+*************************** 12. row ***************************
+   meta_id: 43893
+   post_id: 6225
+  meta_key: csic_faq_json
+meta_value: [
+  {"question": "How is dental SEO different from general local SEO?", "answer": "The mechanics are similar (Google Business Profile, reviews, site technical health), but dental SEO also involves procedure-specific content — implants, Invisalign, pediatric care — and schema markup specific to healthcare/dental providers, which general local SEO campaigns often skip."},
+  {"question": "Can you guarantee a top-3 map pack ranking?", "answer": "No, and any agency that guarantees a specific ranking position isn't being straight with you — Google's algorithm isn't something any outside party controls. What we commit to is a clear, auditable process and regular reporting on the signals that drive local ranking."},
+  {"question": "Do you work with multi-location dental practices?", "answer": "Yes. Multi-location practices need a dedicated, properly structured page and Google Business Profile per location — trying to rank one page for multiple cities is one of the most common mistakes we see."},
+  {"question": "How long before we see new patient inquiries increase?", "answer": "Technical and profile fixes can influence visibility within weeks. Meaningful, sustained new-patient volume from organic/local search typically takes 3–6 months, depending on how competitive your market is."},
+  {"question": "Is this the same as the dental growth campaign page on your site?", "answer": "No — that page covers broader practice-growth strategy. This page is specifically about SEO and local search visibility. They're complementary, not duplicates."}
+]
+
+*************************** 13. row ***************************
+   meta_id: 43905
+   post_id: 6225
+  meta_key: rank_math_title
+meta_value: Dental SEO Services | Dental SEO Company | CSIC
+*************************** 14. row ***************************
+   meta_id: 43906
+   post_id: 6225
+  meta_key: rank_math_description
+meta_value: Dental SEO services built for new-patient growth: Google Business Profile, local SEO, and site fixes that get your practice found.
+*************************** 15. row ***************************
+   meta_id: 43922
+   post_id: 6225
+  meta_key: _edit_lock
+meta_value: 1795827137:3
+*************************** 16. row ***************************
+   meta_id: 43928
+   post_id: 6225
+  meta_key: rank_math_seo_score
+meta_value: 11
+*************************** 17. row ***************************
+   meta_id: 43932
+   post_id: 6225
+  meta_key: _edit_last
+meta_value: 3
+*************************** 18. row ***************************
+   meta_id: 43933
+   post_id: 6225
+  meta_key: rank_math_analytic_object_id
+meta_value: 160
+*************************** 19. row ***************************
+   meta_id: 43894
+   post_id: 6226
+  meta_key: rank_math_internal_links_processed
+meta_value: 1
+*************************** 20. row ***************************
+   meta_id: 43895
+   post_id: 6226
+  meta_key: _wp_page_template
+meta_value: template-service.php
+*************************** 21. row ***************************
+   meta_id: 43896
+   post_id: 6226
+  meta_key: csic_faq_json
+meta_value: [
+  {"question": "What makes healthcare SEO different from SEO for other local businesses?", "answer": "Google applies stricter quality standards (YMYL/E-E-A-T) to medical content, weighing author credentials, site trustworthiness, and technical quality more heavily than it does for most other local business categories."},
+  {"question": "Do you work with multi-location medical groups?", "answer": "Yes — each location needs its own properly structured Google Business Profile and, in most cases, its own landing page, rather than one page trying to rank for multiple cities."},
+  {"question": "Can you guarantee specific rankings for medical search terms?", "answer": "No. Guaranteed rankings aren't something any outside agency controls. We commit to a defined technical and content process, with regular reporting on the signals that drive ranking."},
+  {"question": "How do you handle compliance-sensitive content?", "answer": "We write and structure content around general service information and patient search intent; we don't publish specific outcome claims, statistics, or testimonials without the practice's own sign-off on accuracy and compliance."},
+  {"question": "How long until we see results?", "answer": "Technical fixes show up in Search Console within weeks. Meaningful organic/local ranking movement for competitive medical terms typically takes 3–6 months."}
+]
+
+*************************** 22. row ***************************
+   meta_id: 43907
+   post_id: 6226
+  meta_key: rank_math_title
+meta_value: Healthcare SEO Services | Healthcare SEO Company
+*************************** 23. row ***************************
+   meta_id: 43908
+   post_id: 6226
+  meta_key: rank_math_description
+meta_value: Healthcare SEO services for medical practices: technical SEO, local search, and E-E-A-T-ready content. Free audit available.
+*************************** 24. row ***************************
+   meta_id: 43921
+   post_id: 6226
+  meta_key: _edit_lock
+meta_value: 1795827115:3
+*************************** 25. row ***************************
+   meta_id: 43927
+   post_id: 6226
+  meta_key: rank_math_seo_score
+meta_value: 11
+*************************** 26. row ***************************
+   meta_id: 43930
+   post_id: 6226
+  meta_key: _edit_last
+meta_value: 3
+*************************** 27. row ***************************
+   meta_id: 43931
+   post_id: 6226
+  meta_key: rank_math_analytic_object_id
+meta_value: 159
+*************************** 28. row ***************************
+   meta_id: 43897
+   post_id: 6227
+  meta_key: rank_math_internal_links_processed
+meta_value: 1
+*************************** 29. row ***************************
+   meta_id: 43898
+   post_id: 6227
+  meta_key: _wp_page_template
+meta_value: template-service.php
+*************************** 30. row ***************************
+   meta_id: 43899
+   post_id: 6227
+  meta_key: csic_faq_json
+meta_value: [
+  {"question": "Do you build on WordPress or Shopify?", "answer": "Both, depending on your business. Shopify for e-commerce, WordPress for content-driven or service-business sites. We'll recommend based on what you're selling and how you need to manage it."},
+  {"question": "Will my new site be SEO-ready at launch?", "answer": "Yes — technical SEO (schema, site speed, mobile usability, clean URL structure) is built in during development, not added afterward. If you're migrating from an existing site, we also handle redirect mapping so you don't lose existing rankings."},
+  {"question": "How long does a typical website project take?", "answer": "It depends on scope — a focused Shopify or WordPress rebuild typically runs several weeks; a larger multi-page site with custom integrations takes longer. We'll give you a specific timeline after the discovery phase."},
+  {"question": "Can you redesign an existing site without losing our current rankings?", "answer": "Yes, with proper planning — this is one of the most common ways sites lose organic traffic, usually from broken redirects or lost content during a migration. We map and test redirects as a required step, not an afterthought."},
+  {"question": "Do you offer ongoing maintenance after launch?", "answer": "Yes. Site performance degrades over time as plugins, content, and traffic change, so we offer ongoing technical maintenance rather than a one-time handoff."}
+]
+
+*************************** 31. row ***************************
+   meta_id: 43909
+   post_id: 6227
+  meta_key: rank_math_title
+meta_value: Website Design Atlanta | Web Design & SEO Services
+*************************** 32. row ***************************
+   meta_id: 43910
+   post_id: 6227
+  meta_key: rank_math_description
+meta_value: Website design and development in Atlanta on WordPress or Shopify, built with SEO in from day one. Free audit available.
+*************************** 33. row ***************************
+   meta_id: 43920
+   post_id: 6227
+  meta_key: _edit_lock
+meta_value: 1795827104:3
+*************************** 34. row ***************************
+   meta_id: 43924
+   post_id: 6227
+  meta_key: rank_math_seo_score
+meta_value: 11
+*************************** 35. row ***************************
+   meta_id: 43925
+   post_id: 6227
+  meta_key: _edit_last
+meta_value: 3
+*************************** 36. row ***************************
+   meta_id: 43926
+   post_id: 6227
+  meta_key: rank_math_analytic_object_id
+meta_value: 158
+*************************** 37. row ***************************
+   meta_id: 43900
+   post_id: 6228
+  meta_key: rank_math_internal_links_processed
+meta_value: 1
+*************************** 38. row ***************************
+   meta_id: 43901
+   post_id: 6228
+  meta_key: _wp_page_template
+meta_value: template-service.php
+*************************** 39. row ***************************
+   meta_id: 43902
+   post_id: 6228
+  meta_key: csic_faq_json
+meta_value: [
+  {"question": "Can you get a negative review or article removed from Google?", "answer": "We can't guarantee removal — no legitimate agency can. We can help you respond to reviews, request removal from the platform when content violates its own policies, and strengthen your own search presence so accurate information ranks ahead of outdated or inaccurate results."},
+  {"question": "How is this different from just asking customers for reviews ourselves?", "answer": "Review generation is one piece of it. The bigger piece is the SEO work — making sure your own website and profile are strong enough to outrank negative or outdated results, which review volume alone doesn't fix."},
+  {"question": "Do you work with businesses outside Atlanta?", "answer": "Our local reputation work focuses on the Atlanta metro, but the underlying review-management and SEO process isn't geography-limited."},
+  {"question": "How long does it take to see improvement?", "answer": "Review response and generation can show movement within weeks. Changing how a brand name's search results look — outranking older negative or outdated content — typically takes longer, often 2–4 months depending on what's currently ranking."},
+  {"question": "Is this only for businesses with a reputation problem right now?", "answer": "No — most of our reputation management clients start proactively, before a bad review or result becomes a real problem. It's easier to build a strong, monitored presence than to repair one after damage is done."}
+]
+
+*************************** 40. row ***************************
+   meta_id: 43911
+   post_id: 6228
+  meta_key: rank_math_title
+meta_value: Reputation Management Atlanta | Review & SEO Defense
+*************************** 41. row ***************************
+   meta_id: 43912
+   post_id: 6228
+  meta_key: rank_math_description
+meta_value: Reputation management for Atlanta businesses: review monitoring, generation, and SEO to keep accurate information ranking first.
+*************************** 42. row ***************************
+   meta_id: 43916
+   post_id: 6228
+  meta_key: _edit_lock
+meta_value: 1795826939:3
+*************************** 43. row ***************************
+   meta_id: 43917
+   post_id: 6228
+  meta_key: rank_math_seo_score
+meta_value: 12
+*************************** 44. row ***************************
+   meta_id: 43918
+   post_id: 6228
+  meta_key: _edit_last
+meta_value: 3
+*************************** 45. row ***************************
+   meta_id: 43919
+   post_id: 6228
+  meta_key: rank_math_analytic_object_id
+meta_value: 157
+
