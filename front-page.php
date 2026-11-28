@@ -274,6 +274,9 @@
                     <a href="<?php echo esc_url( home_url( '/csic-dental-firm-seo-growth/' ) ); ?>" class="px-5 py-2 rounded-full border border-gray-200 text-sm font-semibold text-gray-700 hover:border-primary hover:text-primary transition text-decoration-none">
                         Dental SEO
                     </a>
+                    <a href="<?php echo esc_url( home_url( '/law-firm-seo-services/' ) ); ?>" class="px-5 py-2 rounded-full border border-gray-200 text-sm font-semibold text-gray-700 hover:border-primary hover:text-primary transition text-decoration-none">
+                        Law Firm SEO Services
+                    </a>
                 </div>
             </div>
         </div>
