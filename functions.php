@@ -705,3 +705,56 @@ function csic_render_faq_section() {
 		echo '<script type="application/ld+json" class="csic-faq-schema">' . wp_json_encode( $schema ) . '</script>';
 	}
 }
+
+/**
+ * CSIC: Service schema + correct og:type for the agency's service-vertical
+ * pages (template-service.php — Atlanta SEO, dental, healthcare, website
+ * design, reputation, law firm).
+ *
+ * Rank Math's sitewide default for the Page post type is "Article"
+ * (Titles & Meta > Pages), and its OpenGraph type for any singular
+ * non-front-page defaults to "article" regardless of that setting. Both
+ * are wrong for these pages — they're service offerings, not articles.
+ * Rather than change the sitewide Pages default (which would affect
+ * every Page on the site, not just these), each service-vertical page
+ * has its own rank_math_rich_snippet meta set to "off" to suppress the
+ * Article schema, and this adds a Service schema (chained to the
+ * existing #professionalservice entity as provider) plus forces og:type
+ * to "website" for just this template.
+ */
+function csic_service_page_schema() {
+	if ( ! is_page_template( 'template-service.php' ) ) {
+		return;
+	}
+
+	$schema = array(
+		'@context'   => 'https://schema.org',
+		'@type'      => 'Service',
+		'name'       => get_the_title(),
+		'url'        => get_permalink(),
+		'provider'   => array(
+			'@id' => home_url( '/#professionalservice' ),
+		),
+		'areaServed' => array(
+			array(
+				'@type' => 'City',
+				'name'  => 'Atlanta',
+			),
+			array(
+				'@type' => 'AdministrativeArea',
+				'name'  => 'Atlanta Metropolitan Area',
+			),
+		),
+	);
+
+	echo "\n<script type=\"application/ld+json\" class=\"csic-service-schema\">" . wp_json_encode( $schema ) . "</script>\n";
+}
+add_action( 'wp_head', 'csic_service_page_schema' );
+
+function csic_service_page_og_type( $type ) {
+	if ( is_page_template( 'template-service.php' ) ) {
+		return 'website';
+	}
+	return $type;
+}
+add_filter( 'rank_math/opengraph/type', 'csic_service_page_og_type' );
