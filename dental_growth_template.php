@@ -46,7 +46,7 @@ Template Name: Dentist SEO Landing
             clear: both;
         }
 
-        .audit-form-container .wpforms-field-label {
+        .audit-form-container .wpforms-field-label:not(.wpforms-label-hide) {
             display: block !important;
             font-weight: 700 !important;
             font-size: 13px !important;
@@ -258,8 +258,7 @@ Template Name: Dentist SEO Landing
                 <span class="absolute -top-4 left-1/2 -translate-x-1/2 bg-primary text-white text-[10px] font-bold px-6 py-2 rounded-full uppercase tracking-widest">Authority Tier</span>
                 
                 <div class="text-5xl font-black mt-8 mb-2 text-gray-900">$2,500<span class="text-lg text-gray-400 font-medium">/mo</span></div>
-                <p class="text-xs font-bold text-primary uppercase tracking-widest mb-8 italic">Get your special pricing for your practice</p>
-                
+
                 <h3 class="font-bold mb-8 text-xl">Complete Growth Partnership</h3>
                 <ul class="text-left space-y-4 mb-10 text-sm text-gray-600">
                     <li><i class="fas fa-check text-green-500 mr-2"></i> Dedicated Tech Support</li>

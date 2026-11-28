@@ -28,7 +28,7 @@
         
         /* WPFORMS NEAT OVERRIDE FOR ISOLATED PAGE */
         .wpforms-container { max-width: 600px !important; margin: 0 auto !important; background: #fff !important; padding: 40px !important; border-radius: 16px !important; shadow: 0 10px 15px -3px rgba(0,0,0,0.1); }
-        .wpforms-form .wpforms-field-label { font-weight: 700 !important; color: #374151 !important; margin-bottom: 8px !important; display: block !important; }
+        .wpforms-form .wpforms-field-label:not(.wpforms-label-hide) { font-weight: 700 !important; color: #374151 !important; margin-bottom: 8px !important; display: block !important; }
         .wpforms-form input { border: 1px solid #d1d5db !important; padding: 12px !important; border-radius: 8px !important; width: 100% !important; }
         .wpforms-submit-container { text-align: center !important; }
         .wpforms-submit { background-color: var(--primary) !important; color: #fff !important; padding: 14px 40px !important; border-radius: 8px !important; font-weight: 700 !important; width: 100% !important; cursor: pointer !important; }

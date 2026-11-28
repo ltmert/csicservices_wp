@@ -115,7 +115,7 @@ if ( ! defined( 'CSIC_SHOPIFY_AUDIT_WPFORMS_ID' ) ) {
 
         /* WPForms field styling for the audit form card */
         .audit-form-container .wpforms-field { padding: 0 !important; margin-bottom: 18px !important; clear: both; }
-        .audit-form-container .wpforms-field-label { display: block !important; font-weight: 700 !important; font-size: 12px !important; text-transform: uppercase !important; letter-spacing: 0.05em !important; color: #4a5568 !important; margin-bottom: 6px !important; }
+        .audit-form-container .wpforms-field-label:not(.wpforms-label-hide) { display: block !important; font-weight: 700 !important; font-size: 12px !important; text-transform: uppercase !important; letter-spacing: 0.05em !important; color: #4a5568 !important; margin-bottom: 6px !important; }
         .audit-form-container input, .audit-form-container textarea { width: 100% !important; padding: 12px 16px !important; border-radius: 8px !important; border: 1px solid #cbd5e0 !important; background: #ffffff !important; font-size: 16px !important; color: #2d3748 !important; box-shadow: none !important; height: auto !important; }
         .audit-form-container input:focus { border-color: var(--primary) !important; outline: none !important; box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12) !important; }
         .audit-form-container .wpforms-submit-container { text-align: center !important; padding: 0 !important; margin-top: 6px !important; }

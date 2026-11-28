@@ -164,7 +164,7 @@
                 </div>
             </div>
             <div class="relative">
-                <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800" alt="Dashboard" class="rounded-xl shadow-2xl">
+                <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800" alt="Analytics dashboard showing organic search traffic and ranking growth" class="rounded-xl shadow-2xl">
                 <!-- Floating Trust Card -->
                 <div class="absolute -bottom-6 -left-6 bg-white p-4 rounded-lg shadow-xl border border-gray-100 hidden md:block">
                     <p class="text-xs font-bold text-gray-400 uppercase">Tech Accuracy</p>

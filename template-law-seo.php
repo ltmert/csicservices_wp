@@ -75,7 +75,8 @@
     <section class="py-24 bg-white border-b">
         <div class="max-w-4xl mx-auto px-6 text-center">
             <h2 class="mb-8">Why 90% of Law Firms Fail to Rank</h2>
-            <p class="text-lg text-gray-500 mb-16 italic">"Our website looks great, but the phone isn't ringing."</p>
+            <p class="text-lg text-gray-500 mb-4 italic">"Our website looks great, but the phone isn't ringing."</p>
+            <p class="text-xs text-gray-400 uppercase tracking-widest mb-16">A common complaint we hear from firms before they switch agencies</p>
             <div class="grid md:grid-cols-3 gap-12 text-left">
                 <div>
                     <div class="w-12 h-12 bg-red-50 text-red-600 rounded-lg flex items-center justify-center mb-6"><i class="fas fa-code-branch"></i></div>

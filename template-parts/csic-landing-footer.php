@@ -46,7 +46,7 @@ $csic_footer_blurb = ! empty( $args['blurb'] )
             <h4 class="text-white font-bold mb-4">Niche Campaigns</h4>
             <div class="relative inline-block text-left w-full">
                 <select onchange="if (this.value) window.location.href=this.value;" class="bg-gray-800 text-gray-200 text-xs rounded border border-gray-700 p-2.5 w-full focus:outline-none focus:ring-1 focus:ring-blue-500">
-                    <option value="">Select Target Radius...</option>
+                    <option value="">Jump to a Campaign Page...</option>
                     <option value="/csic-dental-firm-seo-growth/">Dentist SEO Campaign</option>
                     <option value="/csic-law-firm-seo-growth/">Law Firm SEO Campaign</option>
                     <option value="/salesforce-engineering-on-shore-admin-custom-ui/">Salesforce Admin Integration</option>
