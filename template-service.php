@@ -38,12 +38,13 @@ get_header(); ?>
         <header class="pt-24 pb-20 px-6 bg-slate-50 border-b border-slate-100">
             <div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-12 items-center">
                 <div>
-                    <span class="inline-flex items-center px-3 py-1 rounded-full text-[10px] font-black bg-blue-100 text-blue-700 uppercase tracking-widest mb-6">
-                        Enterprise Solutions
-                    </span>
                     <h1 class="hero-title mb-6"><?php the_title(); ?></h1>
                     <div class="text-lg text-slate-500 max-w-lg mb-8">
-                        Technical precision and data-driven execution to scale your <?php the_title(); ?> performance in the US market.
+                        <?php if ( has_excerpt() ) : ?>
+                            <?php echo esc_html( get_the_excerpt() ); ?>
+                        <?php else : ?>
+                            Technical, data-driven execution from a team that builds sites as well as it audits them.
+                        <?php endif; ?>
                     </div>
                     <div class="flex flex-wrap gap-4">
                         <a href="#audit" class="bg-blue-600 text-white px-8 py-4 rounded-xl font-bold text-sm uppercase tracking-widest hover:bg-blue-700 transition shadow-lg">Request Strategy</a>
@@ -54,15 +55,13 @@ get_header(); ?>
                     <div class="absolute -top-10 -right-10 w-64 h-64 bg-blue-600/10 rounded-full blur-3xl"></div>
                     <div class="bg-white p-8 rounded-[2.5rem] shadow-2xl border border-slate-100 relative z-10">
                         <div class="flex items-center justify-between mb-8">
-                            <div class="text-xs font-black text-slate-400 uppercase tracking-widest">Growth Metrics</div>
-                            <div class="text-blue-600 font-bold text-xs uppercase">Live Data</div>
+                            <div class="text-xs font-black text-slate-400 uppercase tracking-widest">What's Included</div>
                         </div>
-                        <div class="space-y-6">
-                            <div class="h-2 bg-slate-100 rounded-full overflow-hidden"><div class="bg-blue-600 h-full w-[85%]"></div></div>
-                            <div class="h-2 bg-slate-100 rounded-full overflow-hidden"><div class="bg-blue-400 h-full w-[92%]"></div></div>
-                            <div class="h-2 bg-slate-100 rounded-full overflow-hidden"><div class="bg-blue-200 h-full w-[78%]"></div></div>
-                        </div>
-                        <p class="mt-8 text-xs text-slate-400 italic">Targeting Alpha benchmarks for <?php the_title(); ?>.</p>
+                        <ul class="space-y-4 text-sm text-slate-600">
+                            <li class="flex items-start gap-3"><i class="fa fa-check text-blue-600 mt-1"></i><span>Technical SEO audit &amp; fixes</span></li>
+                            <li class="flex items-start gap-3"><i class="fa fa-check text-blue-600 mt-1"></i><span>Local search &amp; Google Business Profile</span></li>
+                            <li class="flex items-start gap-3"><i class="fa fa-check text-blue-600 mt-1"></i><span>Monthly reporting, no long-term lock-in</span></li>
+                        </ul>
                     </div>
                 </div>
             </div>
@@ -82,7 +81,7 @@ get_header(); ?>
             <div class="max-w-7xl mx-auto">
                 <div class="text-center mb-16">
                     <h2 class="section-title">The CSIC Advantage</h2>
-                    <p class="text-slate-500">Why leading US businesses trust us for their <?php the_title(); ?>.</p>
+                    <p class="text-slate-500">What makes CSIC different from a typical SEO vendor.</p>
                 </div>
                 <div class="grid md:grid-cols-3 gap-8">
                     <div class="feature-card bg-white">
@@ -109,8 +108,8 @@ get_header(); ?>
             <div class="max-w-3xl mx-auto bg-slate-900 rounded-[3rem] p-12 text-center text-white relative overflow-hidden shadow-2xl">
                 <div class="absolute top-0 right-0 w-64 h-64 bg-blue-600 opacity-20 blur-[100px] rounded-full"></div>
                 <div class="relative z-10">
-                    <h2 class="text-3xl md:text-5xl font-extrabold mb-6 tracking-tight uppercase">Analyze Your <br><span class="text-blue-500 underline decoration-blue-800"><?php the_title(); ?></span></h2>
-                    <p class="text-slate-400 mb-10 text-lg">Stop guessing. Get a professional technical audit of your <?php the_title(); ?> infrastructure today.</p>
+                    <h2 class="text-3xl md:text-5xl font-extrabold mb-6 tracking-tight uppercase">Get a Free <br><span class="text-blue-500 underline decoration-blue-800">Technical Audit</span></h2>
+                    <p class="text-slate-400 mb-10 text-lg">Stop guessing. Get a professional technical audit of your site today.</p>
                     
                     <div class="flex flex-col sm:flex-row justify-center gap-4 max-w-md mx-auto">
                         <input type="url" placeholder="Your Website URL" class="px-6 py-4 rounded-xl bg-slate-800 border-none text-white focus:ring-2 focus:ring-blue-600 flex-1">

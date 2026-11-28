@@ -87,7 +87,7 @@ $footer_nav_menu = wp_nav_menu( [
             <div class="csic-footer-heading" style="font-size: 20px !important;">CSIC Services</div>
             <p style="font-size: 14px !important; max-width: 300px;">
                 Headquartered in Kennesaw, GA. <br>
-                Engineering-led growth and performance infrastructure for global brands.
+                Engineering-led SEO, PPC, and web growth for local, regional, and e-commerce businesses.
             </p>
         </div>
 
