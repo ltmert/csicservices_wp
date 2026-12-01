@@ -47,7 +47,7 @@ get_header(); ?>
                 <?php the_content(); ?>
             </div>
 
-            <?php if ( has_category( 'legal' ) ) :
+            <?php if ( has_category( 'legal-csic' ) ) :
                 $csic_ga_bar_url = csic_get_georgia_bar_compliance_url();
                 if ( $csic_ga_bar_url ) :
             ?>

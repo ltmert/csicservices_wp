@@ -4,7 +4,7 @@
  * Description: Fully isolated informational page explaining the Georgia Rules
  * of Professional Conduct governing lawyer advertising and how CSIC Services
  * builds legal-vertical marketing to respect them. Linked to from every
- * "Legal" category blog post via functions.php's
+ * "Legal CSIC" (slug legal-csic) category blog post via functions.php's
  * csic_get_georgia_bar_compliance_url().
  */
 ?>
