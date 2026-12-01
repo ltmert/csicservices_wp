@@ -18,7 +18,9 @@
       "$defaults",
       "Bash(git push origin main)",
       "Bash(ssh csic-a2 *wp post create*)",
-      "Bash(ssh csic-a2 *wp post meta*)"
+      "Bash(ssh csic-a2 *wp post update*)",
+      "Bash(ssh csic-a2 *wp post meta*)",
+      "Bash(ssh csic-a2 *wp post list*)"
     ]
   }
 }

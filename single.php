@@ -47,6 +47,23 @@ get_header(); ?>
                 <?php the_content(); ?>
             </div>
 
+            <?php if ( has_category( 'legal' ) ) :
+                $csic_ga_bar_url = csic_get_georgia_bar_compliance_url();
+                if ( $csic_ga_bar_url ) :
+            ?>
+                <!-- GEORGIA BAR ADVERTISING COMPLIANCE NOTICE (Legal category posts only) -->
+                <div class="max-w-3xl mx-auto mt-4 mb-12 px-6 py-5 rounded-xl border-l-4 border-blue-600 bg-blue-50 text-sm text-slate-600 leading-relaxed">
+                    <i class="fas fa-balance-scale text-blue-600 mr-2"></i>
+                    This article is published by CSIC Services, a marketing partner to law firms, and is not
+                    legal advice. Learn how we approach
+                    <a href="<?php echo esc_url( $csic_ga_bar_url ); ?>" class="text-blue-600 font-bold hover:underline">Georgia Bar advertising compliance</a>
+                    for our legal clients.
+                </div>
+            <?php
+                endif;
+            endif;
+            ?>
+
             <!-- SHARING / FOOTER METADATA -->
             <footer class="max-w-3xl mx-auto border-t border-slate-100 pt-8 mt-12 flex justify-between items-center text-xs text-slate-400 font-bold uppercase tracking-widest">
                 <span>Categorized under: <?php the_category(', '); ?></span>

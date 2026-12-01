@@ -778,3 +778,29 @@ function csic_service_page_og_type( $type ) {
 	return $type;
 }
 add_filter( 'rank_math/opengraph/type', 'csic_service_page_og_type' );
+
+/**
+ * CSIC: resolves the permalink of the Georgia Bar advertising-compliance
+ * page (template-georgia-bar-compliance.php) so single.php can link to it
+ * from "Legal" category blog posts without hardcoding a slug that could
+ * drift if the page is ever renamed/moved in wp-admin.
+ */
+function csic_get_georgia_bar_compliance_url() {
+	static $url = null;
+	if ( null !== $url ) {
+		return $url;
+	}
+
+	$pages = get_posts( array(
+		'post_type'      => 'page',
+		'post_status'    => 'publish',
+		'posts_per_page' => 1,
+		'fields'         => 'ids',
+		'meta_key'       => '_wp_page_template',
+		'meta_value'     => 'template-georgia-bar-compliance.php',
+	) );
+
+	$url = ! empty( $pages ) ? get_permalink( $pages[0] ) : '';
+
+	return $url;
+}
