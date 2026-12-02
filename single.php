@@ -81,7 +81,7 @@ get_header(); ?>
                     <h4>Get Help</h4>
                     <a class="csic-sidebar-cta" href="#wpforms-form-6157">Get a Free Local Visibility Check</a>
                 </div>
-                <div class="csic-sidebar-card csic-products-placeholder">[ Products block placeholder &mdash; no shared Products block exists yet ]</div>
+                <?php echo do_shortcode( '[csic_products_block style="compact"]' ); ?>
                 <?php $csic_related = csic_legal_reading_related_posts(); if ( $csic_related ) : ?>
                 <div class="csic-sidebar-card">
                     <h4>Related Articles</h4>

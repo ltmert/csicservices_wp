@@ -985,3 +985,60 @@ function csic_legal_reading_css() {
 	<?php
 }
 add_action( 'wp_head', 'csic_legal_reading_css' );
+
+/**
+ * CSIC: single shared Products block (Lead Leak Audit / Instant Text-Back),
+ * used via [csic_products_block] on every law-firm page instead of each
+ * page hand-coding its own copy of the cards. Prices come from
+ * csic_price_shortcode()/csic_product_prices_defaults(), the same single
+ * source already used sitewide -- never duplicated here.
+ *
+ * style="full" (default): the 2-column card grid for mid-page placement.
+ * style="compact": stacked cards reusing the .csic-sidebar-card/.csic-sidebar-cta
+ * styles from the legal-reading sidebar, for the ~300px right column.
+ */
+function csic_products_block_shortcode( $atts ) {
+	$atts     = shortcode_atts( array( 'style' => 'full' ), $atts, 'csic_products_block' );
+	$products = array(
+		'lead-leak-audit'   => array(
+			'name' => 'Lead Leak Audit',
+			'desc' => 'A secret-shopper test of your phone, web form, and email, with a written fix list.',
+			'url'  => 'https://csicservices.com/lead-leak-audit/',
+		),
+		'instant-text-back' => array(
+			'name' => 'Instant Text-Back',
+			'desc' => 'Reply to every lead in seconds, even when no one can pick up.',
+			'url'  => 'https://csicservices.com/instant-text-back/',
+		),
+	);
+
+	ob_start();
+	if ( 'compact' === $atts['style'] ) {
+		foreach ( $products as $csic_product_slug => $p ) :
+			?>
+			<div class="csic-sidebar-card">
+				<h4><?php echo esc_html( $p['name'] ); ?></h4>
+				<p style="font-size:13px;color:#475569;margin:0 0 10px;"><?php echo esc_html( $p['desc'] ); ?></p>
+				<div style="font-weight:800;margin-bottom:10px;"><?php echo esc_html( csic_price_shortcode( array( 'product' => $csic_product_slug ) ) ); ?></div>
+				<a class="csic-sidebar-cta" href="<?php echo esc_url( $p['url'] ); ?>">See Details</a>
+			</div>
+			<?php
+		endforeach;
+	} else {
+		?>
+		<div class="grid grid-cols-1 md:grid-cols-2 gap-6 my-10">
+			<?php foreach ( $products as $csic_product_slug => $p ) : ?>
+			<div class="bg-white border border-slate-200 rounded-2xl p-8 shadow-sm hover:shadow-lg transition">
+				<div class="text-xs font-black uppercase tracking-widest text-blue-600 mb-3">New From CSIC</div>
+				<h3 class="text-xl font-extrabold text-slate-900 mb-2"><?php echo esc_html( $p['name'] ); ?></h3>
+				<p class="text-sm text-slate-600 leading-relaxed mb-5"><?php echo esc_html( $p['desc'] ); ?></p>
+				<div class="text-2xl font-black text-slate-900 mb-6"><?php echo esc_html( csic_price_shortcode( array( 'product' => $csic_product_slug ) ) ); ?></div>
+				<a href="<?php echo esc_url( $p['url'] ); ?>" class="inline-block bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-xl font-bold text-sm uppercase tracking-widest transition">See Details</a>
+			</div>
+			<?php endforeach; ?>
+		</div>
+		<?php
+	}
+	return ob_get_clean();
+}
+add_shortcode( 'csic_products_block', 'csic_products_block_shortcode' );
