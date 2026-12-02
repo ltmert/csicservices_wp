@@ -5,8 +5,11 @@
 get_header(); ?>
 
 <main class="bg-white pt-32 pb-24">
-    <?php while ( have_posts() ) : the_post(); ?>
-        <article class="post-article max-w-4xl mx-auto px-6">
+    <?php while ( have_posts() ) : the_post();
+        $csic_legal = csic_is_legal_reading_context();
+    ?>
+        <?php if ( $csic_legal ) : ?><div class="csic-legal-layout"><div class="csic-legal-main"><?php endif; ?>
+        <article class="post-article <?php echo $csic_legal ? '' : 'max-w-4xl mx-auto px-6'; ?>">
             <!-- ARTICLE TITLE & METADATA -->
             <header class="text-center mb-12">
                 <div class="flex justify-center items-center gap-2 mb-4">
@@ -71,6 +74,27 @@ get_header(); ?>
                 <span class="hover:text-blue-600 transition"><a href="<?php echo home_url('/blog'); ?>"><i class="fas fa-chevron-left mr-1"></i> Back to Journal</a></span>
             </footer>
         </article>
+        <?php if ( $csic_legal ) : ?>
+            </div><!-- .csic-legal-main -->
+            <aside class="csic-legal-sidebar">
+                <div class="csic-sidebar-card">
+                    <h4>Get Help</h4>
+                    <a class="csic-sidebar-cta" href="#wpforms-form-6157">Get a Free Local Visibility Check</a>
+                </div>
+                <div class="csic-sidebar-card csic-products-placeholder">[ Products block placeholder &mdash; no shared Products block exists yet ]</div>
+                <?php $csic_related = csic_legal_reading_related_posts(); if ( $csic_related ) : ?>
+                <div class="csic-sidebar-card">
+                    <h4>Related Articles</h4>
+                    <ul>
+                        <?php foreach ( $csic_related as $csic_rp ) : ?>
+                        <li><a href="<?php echo esc_url( get_permalink( $csic_rp ) ); ?>"><?php echo esc_html( get_the_title( $csic_rp ) ); ?></a></li>
+                        <?php endforeach; ?>
+                    </ul>
+                </div>
+                <?php endif; ?>
+            </aside>
+        </div><!-- .csic-legal-layout -->
+        <?php endif; ?>
     <?php endwhile; ?>
 
     <!-- INTEGRATED CALL-TO-ACTION (FREE GROWTH AUDIT FOR Informational Traffic) -->

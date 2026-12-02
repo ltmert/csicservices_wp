@@ -885,3 +885,103 @@ function csic_suppress_duplicate_description_meta( $show ) {
 	return $show;
 }
 add_filter( 'hello_elementor_description_meta_tag', 'csic_suppress_duplicate_description_meta' );
+
+/**
+ * CSIC: Legal-reading typography/layout refresh -- scoped to the Legal CSIC
+ * category posts (single.php) and the /law-firm-seo-services/ page
+ * (template-service.php) only. Everything below is gated behind this one
+ * check, and every new CSS rule is additionally prefixed
+ * body.csic-legal-reading, so nothing here can leak onto the rest of the
+ * site. CSS/layout only -- no text, titles, H1s, meta, links, slugs or SEO
+ * fields are touched by this. Does not load or reference any font file;
+ * uses a plain system font stack, fully decoupled from the separate
+ * icon-font fix.
+ */
+function csic_is_legal_reading_context() {
+	if ( is_singular( 'post' ) && has_category( 'legal-csic' ) ) {
+		return true;
+	}
+	if ( is_page( 'law-firm-seo-services' ) ) {
+		return true;
+	}
+	return false;
+}
+
+function csic_legal_reading_body_class( $classes ) {
+	if ( csic_is_legal_reading_context() ) {
+		$classes[] = 'csic-legal-reading';
+	}
+	return $classes;
+}
+add_filter( 'body_class', 'csic_legal_reading_body_class' );
+
+/**
+ * Related-articles list for the legal-reading sidebar, scoped to the
+ * legal-csic category. Excludes the current post when viewing one.
+ */
+function csic_legal_reading_related_posts( $limit = 4 ) {
+	return get_posts( array(
+		'category_name'  => 'legal-csic',
+		'posts_per_page' => $limit,
+		'post__not_in'   => is_singular( 'post' ) ? array( get_the_ID() ) : array(),
+		'orderby'        => 'date',
+		'order'          => 'DESC',
+	) );
+}
+
+function csic_legal_reading_css() {
+	if ( ! csic_is_legal_reading_context() ) {
+		return;
+	}
+	?>
+	<style id="csic-legal-reading-css">
+	body.csic-legal-reading .post-article, body.csic-legal-reading .post-article *:not(i),
+	body.csic-legal-reading .service-page, body.csic-legal-reading .service-page *:not(i) {
+		font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif !important;
+	}
+	body.csic-legal-reading .prose p, body.csic-legal-reading .content-body p,
+	body.csic-legal-reading .prose li, body.csic-legal-reading .content-body li {
+		font-size: 16px !important; line-height: 1.7 !important; margin-bottom: 1.3em !important;
+	}
+	body.csic-legal-reading .prose h2, body.csic-legal-reading .content-body h2 {
+		font-size: 24px !important; font-weight: 700 !important; text-transform: none !important;
+		letter-spacing: normal !important; margin-top: 1.75em !important; margin-bottom: .6em !important;
+	}
+	body.csic-legal-reading .prose h3, body.csic-legal-reading .content-body h3 {
+		font-size: 19px !important; font-weight: 600 !important; text-transform: none !important; letter-spacing: normal !important;
+	}
+	body.csic-legal-reading article header h1, body.csic-legal-reading h1.hero-title { font-size: 32px !important; font-weight: 700 !important; }
+	@media (min-width: 768px) {
+		body.csic-legal-reading article header h1, body.csic-legal-reading h1.hero-title { font-size: 36px !important; }
+	}
+	body.csic-legal-reading .prose a, body.csic-legal-reading .content-body a {
+		color: #1d4ed8; text-decoration: underline; text-decoration-color: rgba(29,78,216,.35);
+	}
+	body.csic-legal-reading .prose a:hover, body.csic-legal-reading .content-body a:hover { text-decoration-color: #1d4ed8; }
+	body.csic-legal-reading .prose, body.csic-legal-reading .content-body { max-width: 700px !important; }
+
+	body.csic-legal-reading .csic-legal-layout { display: flex; flex-direction: column; gap: 40px; max-width: 1100px; margin: 0 auto; padding: 0 24px; }
+	@media (min-width: 1024px) {
+		body.csic-legal-reading .csic-legal-layout { flex-direction: row; align-items: flex-start; }
+		body.csic-legal-reading .csic-legal-main { flex: 1 1 auto; min-width: 0; }
+		body.csic-legal-reading .csic-legal-sidebar { flex: 0 0 300px; width: 300px; position: sticky; top: 100px; }
+	}
+	body.csic-legal-reading .csic-sidebar-card { background:#f8fafc; border:1px solid #e2e8f0; border-radius:12px; padding:20px; margin-bottom:24px; }
+	body.csic-legal-reading .csic-sidebar-card h4 { font-size:14px !important; font-weight:700 !important; text-transform:uppercase; letter-spacing:.04em; color:#64748b; margin-bottom:12px !important; }
+	body.csic-legal-reading a.csic-sidebar-cta { display:inline-block; background:#2563eb; color:#fff; font-size:14px; font-weight:700; text-decoration:none; padding:10px 18px; border-radius:8px; }
+	body.csic-legal-reading .csic-sidebar-card ul { margin:0; padding:0; list-style:none; }
+	body.csic-legal-reading .csic-sidebar-card ul li { margin-bottom:10px; font-size:14px !important; line-height:1.5 !important; }
+	body.csic-legal-reading .csic-sidebar-card ul li a { color:#1e293b; text-decoration:none; }
+	body.csic-legal-reading .csic-sidebar-card ul li a:hover { color:#2563eb; text-decoration:underline; }
+	body.csic-legal-reading .csic-products-placeholder { border:1px dashed #cbd5e1; color:#94a3b8; font-size:12px; text-align:center; padding:16px; }
+
+	body.csic-legal-reading #rank-math-toc { background:#f8fafc; border:1px solid #e2e8f0; border-radius:12px; padding:20px 24px; margin:2em 0; }
+	body.csic-legal-reading #rank-math-toc h2 { font-size:15px !important; font-weight:700 !important; text-transform:uppercase !important; letter-spacing:.04em; margin-bottom:10px !important; color:#475569; }
+	body.csic-legal-reading #rank-math-toc ul { margin:0 0 0 1.1em; padding:0; }
+	body.csic-legal-reading #rank-math-toc li { margin-bottom:6px; font-size:14px !important; }
+	body.csic-legal-reading #rank-math-toc a { color:#1d4ed8; text-decoration:underline; }
+	@media (max-width: 1023px) { body.csic-legal-reading .csic-legal-sidebar { margin-top:32px; } }
+	</style>
+	<?php
+}
+add_action( 'wp_head', 'csic_legal_reading_css' );

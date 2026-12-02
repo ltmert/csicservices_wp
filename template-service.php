@@ -79,12 +79,35 @@ get_header(); ?>
         </header>
 
         <!-- Section: Main Content Area -->
+        <?php $csic_legal = csic_is_legal_reading_context(); ?>
         <main class="py-24 px-6">
-            <div class="max-w-4xl mx-auto">
+            <?php if ( $csic_legal ) : ?><div class="csic-legal-layout"><div class="csic-legal-main"><?php else : ?><div class="max-w-4xl mx-auto"><?php endif; ?>
                 <div class="content-body">
                     <?php the_content(); ?>
                 </div>
+                <?php if ( $csic_legal ) : ?>
+            </div><!-- .csic-legal-main -->
+            <aside class="csic-legal-sidebar">
+                <div class="csic-sidebar-card">
+                    <h4>Get Help</h4>
+                    <a class="csic-sidebar-cta" href="#audit">Request Strategy</a>
+                </div>
+                <div class="csic-sidebar-card csic-products-placeholder">[ Products block placeholder &mdash; no shared Products block exists yet ]</div>
+                <?php $csic_related = csic_legal_reading_related_posts(); if ( $csic_related ) : ?>
+                <div class="csic-sidebar-card">
+                    <h4>Related Articles</h4>
+                    <ul>
+                        <?php foreach ( $csic_related as $csic_rp ) : ?>
+                        <li><a href="<?php echo esc_url( get_permalink( $csic_rp ) ); ?>"><?php echo esc_html( get_the_title( $csic_rp ) ); ?></a></li>
+                        <?php endforeach; ?>
+                    </ul>
+                </div>
+                <?php endif; ?>
+            </aside>
+        </div><!-- .csic-legal-layout -->
+                <?php else : ?>
             </div>
+                <?php endif; ?>
         </main>
 
         <!-- Section: Core Capabilities (Static but Professional) -->
