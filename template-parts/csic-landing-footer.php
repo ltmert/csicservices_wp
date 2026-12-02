@@ -50,6 +50,7 @@ $csic_footer_blurb = ! empty( $args['blurb'] )
                     <option value="/atlanta-seo-company/">Atlanta SEO</option>
                     <option value="/dental-seo-services/">Dental SEO</option>
                     <option value="/healthcare-seo-services/">Healthcare SEO</option>
+                    <option value="/shopify-seo-ads/">Retail &amp; E-commerce SEO</option>
                     <option value="/law-firm-seo-services/">Law Firm SEO</option>
                     <option value="/csic-dental-firm-seo-growth/">Dentist SEO Campaign</option>
                     <option value="/csic-law-firm-seo-growth/">Law Firm SEO Campaign</option>

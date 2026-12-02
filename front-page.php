@@ -267,7 +267,7 @@
             <!-- Industries We Serve -->
             <div class="mt-16">
                 <p class="text-xs font-black text-gray-400 uppercase tracking-widest mb-6 text-center">Industries We Specialize In</p>
-                <div class="grid md:grid-cols-3 gap-8">
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
                     <div class="p-8 border border-gray-100 rounded-2xl hover:shadow-xl transition group bg-gray-50">
                         <div class="w-14 h-14 bg-blue-100 text-primary flex items-center justify-center rounded-xl mb-6 group-hover:bg-primary group-hover:text-white transition">
                             <i class="fas fa-gavel text-2xl"></i>
@@ -277,6 +277,10 @@
                         <a href="<?php echo esc_url( home_url( '/law-firm-seo-services/' ) ); ?>" class="text-xs font-black text-primary uppercase tracking-widest hover:opacity-75 transition text-decoration-none">
                             See Law Firm SEO Services <i class="fas fa-arrow-right ml-1"></i>
                         </a>
+                        <div class="mt-3 flex flex-wrap gap-x-4 gap-y-1">
+                            <a href="<?php echo esc_url( home_url( '/lead-leak-audit/' ) ); ?>" class="text-[11px] font-semibold text-gray-400 hover:text-primary transition text-decoration-none">Lead Leak Audit</a>
+                            <a href="<?php echo esc_url( home_url( '/instant-text-back/' ) ); ?>" class="text-[11px] font-semibold text-gray-400 hover:text-primary transition text-decoration-none">Instant Text-Back</a>
+                        </div>
                     </div>
                     <div class="p-8 border border-gray-100 rounded-2xl hover:shadow-xl transition group bg-gray-50">
                         <div class="w-14 h-14 bg-blue-100 text-primary flex items-center justify-center rounded-xl mb-6 group-hover:bg-primary group-hover:text-white transition">
@@ -296,6 +300,16 @@
                         <p class="text-gray-600 text-sm mb-4">E-E-A-T-ready technical SEO for medical practices, built by people who also build the sites.</p>
                         <a href="<?php echo esc_url( home_url( '/healthcare-seo-services/' ) ); ?>" class="text-xs font-black text-primary uppercase tracking-widest hover:opacity-75 transition text-decoration-none">
                             See Healthcare SEO Services <i class="fas fa-arrow-right ml-1"></i>
+                        </a>
+                    </div>
+                    <div class="p-8 border border-gray-100 rounded-2xl hover:shadow-xl transition group bg-gray-50">
+                        <div class="w-14 h-14 bg-blue-100 text-primary flex items-center justify-center rounded-xl mb-6 group-hover:bg-primary group-hover:text-white transition">
+                            <i class="fas fa-store text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3">Retail &amp; E-commerce</h3>
+                        <p class="text-gray-600 text-sm mb-4">Shopify SEO and paid ads run by one team, with a free 30-day audit before you commit.</p>
+                        <a href="<?php echo esc_url( home_url( '/shopify-seo-ads/' ) ); ?>" class="text-xs font-black text-primary uppercase tracking-widest hover:opacity-75 transition text-decoration-none">
+                            See Shopify SEO &amp; Ads <i class="fas fa-arrow-right ml-1"></i>
                         </a>
                     </div>
                 </div>
