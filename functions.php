@@ -816,8 +816,8 @@ function csic_get_georgia_bar_compliance_url() {
  */
 function csic_product_prices_defaults() {
 	return array(
-		'lead-leak-audit'   => '$149 one-time',
-		'instant-text-back' => '$97 setup + $49/mo',
+		'lead-leak-audit'   => '$49 one-time',
+		'instant-text-back' => '$49 setup + $10/mo',
 	);
 }
 
