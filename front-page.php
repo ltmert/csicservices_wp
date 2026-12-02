@@ -151,17 +151,34 @@
             <div>
                 <span class="text-primary font-bold uppercase tracking-wider text-xs">Organic Growth & Performance Specialists</span>
                 <h1 class="text-5xl font-extrabold leading-tight mt-4 text-gray-900">
-                    Atlanta <span class="text-primary">SEO</span> &amp; Shopify<br>Growth Agency
+                    Technical SEO &amp; Growth for Law Firms, Dental Practices and Online Stores
                 </h1>
                 <p class="text-xl text-gray-600 mt-6 leading-relaxed">
-                    Based in Kennesaw, GA, we fix the technical barriers holding Atlanta and Georgia businesses back in search. Whether you’re scaling on <strong>Shopify</strong>, <strong>WordPress</strong>, or integrating <strong>Salesforce</strong>, we build the fast, secure foundation your brand needs to dominate search results.
+                    We fix the technical barriers keeping Shopify, WordPress and practice websites from ranking and converting. Based in Kennesaw, GA.
                 </p>
-                <div class="mt-10 flex flex-col sm:flex-row gap-4 items-center">
+                <div class="mt-8 flex flex-wrap gap-3">
+                    <a href="<?php echo esc_url( home_url( '/law-firm-seo-services/' ) ); ?>" class="px-5 py-2 rounded-full border border-gray-200 text-sm font-semibold text-gray-700 hover:border-primary hover:text-primary transition text-decoration-none">
+                        Law Firms
+                    </a>
+                    <a href="<?php echo esc_url( home_url( '/dental-seo-services/' ) ); ?>" class="px-5 py-2 rounded-full border border-gray-200 text-sm font-semibold text-gray-700 hover:border-primary hover:text-primary transition text-decoration-none">
+                        Dental Practices
+                    </a>
+                    <a href="<?php echo esc_url( home_url( '/healthcare-seo-services/' ) ); ?>" class="px-5 py-2 rounded-full border border-gray-200 text-sm font-semibold text-gray-700 hover:border-primary hover:text-primary transition text-decoration-none">
+                        Healthcare Practices
+                    </a>
+                    <a href="<?php echo esc_url( home_url( '/shopify-seo-ads/' ) ); ?>" class="px-5 py-2 rounded-full border border-gray-200 text-sm font-semibold text-gray-700 hover:border-primary hover:text-primary transition text-decoration-none">
+                        Retail &amp; E-commerce
+                    </a>
+                </div>
+                <div class="mt-8 flex flex-col sm:flex-row gap-4 items-center">
                     <a href="https://csicservices.com/get-audit/"
                        class="inline-block bg-primary text-white px-8 py-4 rounded-xl text-lg font-bold shadow-lg btn-animate w-full sm:w-auto text-center">
                         Book Your Free Growth Strategy Call
                     </a>
                 </div>
+                <p class="mt-4 text-sm text-gray-500">
+                    Local to Atlanta? <a href="<?php echo esc_url( home_url( '/atlanta-seo-company/' ) ); ?>" class="text-primary font-semibold hover:underline">See our Atlanta SEO services</a>
+                </p>
             </div>
             <div class="relative">
                 <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800" alt="Analytics dashboard showing organic search traffic and ranking growth" class="rounded-xl shadow-2xl">

@@ -615,20 +615,6 @@ function csic_professional_service_schema() {
 			'addressRegion'   => 'GA',
 			'addressCountry'  => 'US',
 		),
-		'areaServed' => array(
-			array(
-				'@type' => 'City',
-				'name'  => 'Atlanta',
-			),
-			array(
-				'@type' => 'AdministrativeArea',
-				'name'  => 'Atlanta Metropolitan Area',
-			),
-			array(
-				'@type' => 'State',
-				'name'  => 'Georgia',
-			),
-		),
 		'sameAs' => array(
 			'https://linkedin.com/company/csicservices',
 			'https://twitter.com/csicservices',
