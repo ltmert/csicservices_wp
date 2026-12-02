@@ -54,8 +54,19 @@
     <main class="max-w-4xl mx-auto py-20 px-6">
         <h1>Start Your Growth Audit</h1>
         <p class="lead">Complete the details below for your technical video teardown.</p>
-        
-        <?php 
+
+        <?php
+        $csic_product_labels = array(
+            'lead-leak-audit'   => 'Lead Leak Audit',
+            'instant-text-back' => 'Instant Text-Back',
+        );
+        $csic_requested_product = isset( $_GET['product'] ) ? sanitize_key( wp_unslash( $_GET['product'] ) ) : '';
+        if ( isset( $csic_product_labels[ $csic_requested_product ] ) ) :
+        ?>
+            <p class="text-center text-sm font-bold text-primary uppercase tracking-wide mb-6">Regarding: <?php echo esc_html( $csic_product_labels[ $csic_requested_product ] ); ?></p>
+        <?php endif; ?>
+
+        <?php
         while ( have_posts() ) : the_post(); 
             the_content(); 
         endwhile; 

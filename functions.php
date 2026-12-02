@@ -805,3 +805,63 @@ function csic_get_georgia_bar_compliance_url() {
 
 	return $url;
 }
+
+/**
+ * CSIC: single source of truth for the Lead Leak Audit / Instant Text-Back
+ * product prices. Defaults live here in code; a price change can be made
+ * without a deploy via:
+ *   wp option update csic_product_prices '{"lead-leak-audit":"$199 one-time"}' --format=json
+ * The option only needs to carry the keys being overridden -- anything
+ * missing falls back to the default below.
+ */
+function csic_product_prices_defaults() {
+	return array(
+		'lead-leak-audit'   => '$149 one-time',
+		'instant-text-back' => '$97 setup + $49/mo',
+	);
+}
+
+function csic_price_shortcode( $atts ) {
+	$atts   = shortcode_atts( array( 'product' => '' ), $atts, 'csic_price' );
+	$prices = get_option( 'csic_product_prices' );
+	if ( ! is_array( $prices ) ) {
+		$prices = array();
+	}
+	$prices = wp_parse_args( $prices, csic_product_prices_defaults() );
+
+	if ( empty( $atts['product'] ) || empty( $prices[ $atts['product'] ] ) ) {
+		return '';
+	}
+
+	return esc_html( $prices[ $atts['product'] ] );
+}
+add_shortcode( 'csic_price', 'csic_price_shortcode' );
+
+/**
+ * CSIC: optional per-page product slug so template-service.php's built-in
+ * #audit CTA can deep-link to /get-audit/?product=<slug> (which shows a
+ * "Regarding: ..." note -- see template-audit-isolated.php) instead of the
+ * generic audit pitch. Empty/absent on every existing service page, so this
+ * has zero effect on them.
+ */
+function csic_register_product_meta() {
+	register_post_meta(
+		'page',
+		'csic_product_slug',
+		array(
+			'type'          => 'string',
+			'single'        => true,
+			'show_in_rest'  => true,
+			'auth_callback' => function () {
+				return current_user_can( 'edit_pages' );
+			},
+		)
+	);
+}
+add_action( 'init', 'csic_register_product_meta' );
+
+function csic_get_audit_url_for_current_page() {
+	$url     = 'https://csicservices.com/get-audit/';
+	$product = get_post_meta( get_the_ID(), 'csic_product_slug', true );
+	return $product ? add_query_arg( 'product', $product, $url ) : $url;
+}
