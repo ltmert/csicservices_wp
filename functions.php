@@ -865,3 +865,23 @@ function csic_get_audit_url_for_current_page() {
 	$product = get_post_meta( get_the_ID(), 'csic_product_slug', true );
 	return $product ? add_query_arg( 'product', $product, $url ) : $url;
 }
+
+/**
+ * CSIC: Hello Elementor's stock hello_elementor_add_description_meta_tag()
+ * prints its own <meta name="description"> from post_excerpt whenever one
+ * is set, with no awareness of Rank Math. On posts/pages that have both an
+ * excerpt and a Rank Math description (e.g. the service-vertical pages and
+ * the Lead Leak Audit / Instant Text-Back pages), that produces two
+ * conflicting description tags. A number of older blog posts have an
+ * excerpt but no Rank Math description and genuinely rely on this stock
+ * fallback, so it can't just be disabled site-wide -- only suppress it when
+ * Rank Math's own description is actually present for that post.
+ */
+function csic_suppress_duplicate_description_meta( $show ) {
+	$post = get_queried_object();
+	if ( ! empty( $post->ID ) && get_post_meta( $post->ID, 'rank_math_description', true ) ) {
+		return false;
+	}
+	return $show;
+}
+add_filter( 'hello_elementor_description_meta_tag', 'csic_suppress_duplicate_description_meta' );
