@@ -34,7 +34,8 @@ get_header(); ?>
             <div class="prose prose-slate max-w-3xl mx-auto leading-relaxed text-[#272727] text-lg md:text-xl">
                 <style>
                     /* Post template typography, modeled on Nolo's legal-encyclopedia article style (Nunito Sans, near-black body copy) */
-                    .post-article, .post-article * {
+                    /* :not(i) excludes icon tags (Font Awesome <i class="fa...">) so this !important rule doesn't clobber the icon font-family and turn icons into missing-glyph boxes */
+                    .post-article, .post-article *:not(i) {
                         font-family: 'Nunito Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif !important;
                     }
                     .prose p { margin-bottom: 1.75em !important; line-height: 1.8 !important; }
