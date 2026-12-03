@@ -873,10 +873,11 @@ function csic_suppress_duplicate_description_meta( $show ) {
 add_filter( 'hello_elementor_description_meta_tag', 'csic_suppress_duplicate_description_meta' );
 
 /**
- * CSIC: Legal-reading typography/layout refresh -- scoped to the Legal CSIC
- * category posts (single.php) and the /law-firm-seo-services/ page
- * (template-service.php) only. Everything below is gated behind this one
- * check, and every new CSS rule is additionally prefixed
+ * CSIC: Reading typography/layout refresh -- scoped to every single blog
+ * post (single.php) and the /law-firm-seo-services/ page (template-service.php)
+ * only. Originally Legal CSIC-only; broadened to every post so the whole
+ * blog has one consistent look instead of two. Everything below is gated
+ * behind this one check, and every new CSS rule is additionally prefixed
  * body.csic-legal-reading, so nothing here can leak onto the rest of the
  * site. CSS/layout only -- no text, titles, H1s, meta, links, slugs or SEO
  * fields are touched by this. Does not load or reference any font file;
@@ -884,7 +885,7 @@ add_filter( 'hello_elementor_description_meta_tag', 'csic_suppress_duplicate_des
  * icon-font fix.
  */
 function csic_is_legal_reading_context() {
-	if ( is_singular( 'post' ) && has_category( 'legal-csic' ) ) {
+	if ( is_singular( 'post' ) ) {
 		return true;
 	}
 	if ( is_page( 'law-firm-seo-services' ) ) {
@@ -905,9 +906,9 @@ add_filter( 'body_class', 'csic_legal_reading_body_class' );
  * Related-articles list for the legal-reading sidebar, scoped to the
  * legal-csic category. Excludes the current post when viewing one.
  */
-function csic_legal_reading_related_posts( $limit = 4 ) {
+function csic_legal_reading_related_posts( $limit = 4, $category = 'legal-csic' ) {
 	return get_posts( array(
-		'category_name'  => 'legal-csic',
+		'category_name'  => $category,
 		'posts_per_page' => $limit,
 		'post__not_in'   => is_singular( 'post' ) ? array( get_the_ID() ) : array(),
 		'orderby'        => 'date',

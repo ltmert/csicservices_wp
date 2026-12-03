@@ -6,7 +6,8 @@ get_header(); ?>
 
 <main class="bg-white pt-32 pb-24">
     <?php while ( have_posts() ) : the_post();
-        $csic_legal = csic_is_legal_reading_context();
+        $csic_legal         = csic_is_legal_reading_context();
+        $csic_is_legal_post = has_category( 'legal-csic' );
     ?>
         <?php if ( $csic_legal ) : ?><div class="csic-legal-layout"><div class="csic-legal-main"><?php endif; ?>
         <article class="post-article <?php echo $csic_legal ? '' : 'max-w-4xl mx-auto px-6'; ?>">
@@ -35,23 +36,10 @@ get_header(); ?>
 
             <!-- ARTICLE CONTENT -->
             <div class="prose prose-slate max-w-3xl mx-auto leading-relaxed text-[#272727] text-lg md:text-xl">
-                <style>
-                    /* Post template typography, modeled on Nolo's legal-encyclopedia article style (Nunito Sans, near-black body copy) */
-                    /* :not(i) excludes icon tags (Font Awesome <i class="fa...">) so this !important rule doesn't clobber the icon font-family and turn icons into missing-glyph boxes */
-                    .post-article, .post-article *:not(i) {
-                        font-family: 'Nunito Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif !important;
-                    }
-                    .prose p { margin-bottom: 1.75em !important; line-height: 1.8 !important; }
-                    .prose h2, .prose h3 { font-weight: 800 !important; color: #272727 !important; margin-top: 1.75em !important; margin-bottom: 0.5em !important; text-transform: uppercase !important; letter-spacing: -0.01em !important; }
-                    .prose h2 { font-size: 1.5rem !important; }
-                    .prose h3 { font-size: 1.25rem !important; }
-                    .prose ul, .prose ol { margin-bottom: 1.5em !important; padding-left: 1.5em !important; }
-                    .prose li { margin-bottom: 0.5em !important; }
-                </style>
                 <?php the_content(); ?>
             </div>
 
-            <?php if ( has_category( 'legal-csic' ) ) :
+            <?php if ( $csic_is_legal_post ) :
                 $csic_ga_bar_url = csic_get_georgia_bar_compliance_url();
                 if ( $csic_ga_bar_url ) :
             ?>
@@ -78,11 +66,18 @@ get_header(); ?>
             </div><!-- .csic-legal-main -->
             <aside class="csic-legal-sidebar">
                 <div class="csic-sidebar-card">
-                    <h4>Get Help</h4>
-                    <a class="csic-sidebar-cta" href="#wpforms-form-6157">Get a Free Local Visibility Check</a>
+                    <h4>Free Growth Audit</h4>
+                    <a class="csic-sidebar-cta" href="https://csicservices.com/get-audit/">Get Your Free Growth Audit</a>
                 </div>
+                <?php if ( $csic_is_legal_post ) : ?>
                 <?php echo do_shortcode( '[csic_products_block style="compact"]' ); ?>
-                <?php $csic_related = csic_legal_reading_related_posts(); if ( $csic_related ) : ?>
+                <?php endif; ?>
+                <?php
+                $csic_post_categories  = get_the_category();
+                $csic_related_category = ! empty( $csic_post_categories ) ? $csic_post_categories[0]->slug : 'legal-csic';
+                $csic_related           = csic_legal_reading_related_posts( 4, $csic_related_category );
+                if ( $csic_related ) :
+                ?>
                 <div class="csic-sidebar-card">
                     <h4>Related Articles</h4>
                     <ul>
