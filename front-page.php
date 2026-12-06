@@ -154,7 +154,7 @@
                     Technical SEO &amp; Growth for Law Firms, Dental Practices and Online Stores
                 </h1>
                 <p class="text-xl text-gray-600 mt-6 leading-relaxed">
-                    We fix the technical barriers keeping Shopify, WordPress and practice websites from ranking and converting. Based in Kennesaw, GA.
+                    We fix the technical barriers keeping Shopify and WordPress sites &mdash; including law firm, dental and healthcare practice websites &mdash; from ranking and converting. Based in Kennesaw, GA.
                 </p>
                 <div class="mt-8 flex flex-wrap gap-3">
                     <a href="<?php echo esc_url( home_url( '/law-firm-seo-services/' ) ); ?>" class="px-5 py-2 rounded-full border border-gray-200 text-sm font-semibold text-gray-700 hover:border-primary hover:text-primary transition text-decoration-none">
