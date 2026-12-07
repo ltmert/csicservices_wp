@@ -320,6 +320,7 @@ function csic_landing_thank_you_map() {
     'seo_growth_template.php'    => '/seo-thank-you/',
     'salesforce_template.php'    => '/salesforce-thank-you/',
     'template-shopify-seo-ads.php' => '/shopify-growth-thank-you/',
+    'template-tn-intake-check.php' => '/tennessee-intake-thank-you/',
   );
 }
 
@@ -405,6 +406,7 @@ function csic_thank_you_seo_meta() {
     'seo'        => 'SEO Growth Audit Request Received',
     'ppc'        => 'PPC Audit Request Received',
     'salesforce' => 'Salesforce Consultation Request Received',
+    'tennessee'  => 'Intake System Check Request Received',
   );
 
   $phrase = 'Request Received';
@@ -447,6 +449,46 @@ function csic_thank_you_rank_math_description( $description ) {
   return $description;
 }
 add_filter( 'rank_math/frontend/description', 'csic_thank_you_rank_math_description' );
+
+/**
+ * CSIC: Tennessee attorney intake-check Google Ads landing page — forces
+ * noindex (so it never competes with the organic law-firm SEO pages) and
+ * the exact title/description the ad promises, in code rather than relying
+ * on someone filling in the Rank Math metabox correctly in wp-admin. Rank
+ * Math excludes noindex posts from its XML sitemap by default, so this also
+ * covers "exclude from the sitemap" with no separate sitemap code needed.
+ */
+function csic_tn_intake_seo_meta() {
+  return array(
+    'title' => 'Intake System Check for Tennessee Solo Attorneys | CSIC Services',
+    'desc'  => 'We test your phones, forms, and text follow-up like a real prospect would, then show you what\'s leaking. $49. Search visibility report included.',
+  );
+}
+
+function csic_tn_intake_rank_math_robots( $robots ) {
+  if ( is_page_template( 'template-tn-intake-check.php' ) ) {
+    $robots['index']  = 'noindex';
+    $robots['follow'] = 'follow';
+  }
+  return $robots;
+}
+add_filter( 'rank_math/frontend/robots', 'csic_tn_intake_rank_math_robots' );
+
+function csic_tn_intake_rank_math_title( $title ) {
+  if ( is_page_template( 'template-tn-intake-check.php' ) ) {
+    return csic_tn_intake_seo_meta()['title'];
+  }
+  return $title;
+}
+add_filter( 'rank_math/frontend/title', 'csic_tn_intake_rank_math_title' );
+
+function csic_tn_intake_rank_math_description( $description ) {
+  if ( is_page_template( 'template-tn-intake-check.php' ) ) {
+    return csic_tn_intake_seo_meta()['desc'];
+  }
+  return $description;
+}
+add_filter( 'rank_math/frontend/description', 'csic_tn_intake_rank_math_description' );
 
 /**
  * CSIC: Rank Math doesn't register its SEO meta keys for REST, so

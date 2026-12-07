@@ -36,6 +36,10 @@ $csic_ty_config = array(
 		'label' => 'Salesforce',
 		'title' => 'Salesforce Consultation Request Received',
 	),
+	'tennessee'  => array(
+		'label' => 'Tennessee law firm',
+		'title' => 'Intake System Check Request Received',
+	),
 );
 
 $csic_ty_slug = '';
