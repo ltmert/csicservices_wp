@@ -358,10 +358,26 @@ document.addEventListener( 'DOMContentLoaded', function () {
     } );
 } );
 
-document.addEventListener( 'wpformsAjaxSubmitSuccess', function () {
+// Once-per-load guard: stops a double-click or a stray re-fire (now that
+// this binds via two paths below) from counting as two leads.
+var shopifySeoAuditLeadFired = false;
+function csicFireShopifySeoAuditLead() {
+    if ( shopifySeoAuditLeadFired ) {
+        return;
+    }
+    shopifySeoAuditLeadFired = true;
     window.dataLayer = window.dataLayer || [];
     window.dataLayer.push( { event: 'shopify_seo_audit_lead', form_location: 'shopify_seo_audit_landing_page' } );
-} );
+}
+// WPForms fires this via jQuery's trigger(), which a native
+// document.addEventListener() never catches (confirmed live on the TN intake
+// page) — bind via jQuery too, which is the one that actually works. Native
+// listener kept in case a future WPForms version dispatches this as a real
+// DOM event.
+document.addEventListener( 'wpformsAjaxSubmitSuccess', csicFireShopifySeoAuditLead );
+if ( window.jQuery ) {
+    window.jQuery( document ).on( 'wpformsAjaxSubmitSuccess', csicFireShopifySeoAuditLead );
+}
 </script>
 
 <?php wp_footer(); ?>

@@ -376,7 +376,7 @@ document.addEventListener( 'DOMContentLoaded', function () {
 // genuine submission, but this stops a double-click or a stray re-fire from
 // counting as two leads in GA4.
 var tnIntakeLeadFired = false;
-document.addEventListener( 'wpformsAjaxSubmitSuccess', function () {
+function csicFireTnIntakeLead() {
     if ( tnIntakeLeadFired ) {
         return;
     }
@@ -384,7 +384,15 @@ document.addEventListener( 'wpformsAjaxSubmitSuccess', function () {
     if ( typeof gtag === 'function' ) {
         gtag( 'event', 'tn_intake_check_lead', { form_location: 'tennessee_intake_check_landing_page' } );
     }
-} );
+}
+// WPForms fires this via jQuery's trigger(), which a native
+// document.addEventListener() never catches (confirmed live) — bind via
+// jQuery too, which is the one that actually works. Native listener kept in
+// case a future WPForms version dispatches this as a real DOM event.
+document.addEventListener( 'wpformsAjaxSubmitSuccess', csicFireTnIntakeLead );
+if ( window.jQuery ) {
+    window.jQuery( document ).on( 'wpformsAjaxSubmitSuccess', csicFireTnIntakeLead );
+}
 </script>
 
 <?php wp_footer(); ?>

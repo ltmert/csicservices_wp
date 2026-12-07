@@ -400,9 +400,22 @@ function csic_landing_thank_you_ajax_script() {
   }
   ?>
   <script>
-  document.addEventListener( 'wpformsAjaxSubmitSuccess', function () {
-    window.location.assign( <?php echo wp_json_encode( esc_url_raw( $url ) ); ?> );
-  } );
+  ( function () {
+    function csicRedirectAfterSubmit() {
+      window.location.assign( <?php echo wp_json_encode( esc_url_raw( $url ) ); ?> );
+    }
+    // WPForms' AJAX submission runs through jQuery, and it fires this event
+    // via jQuery's own trigger() — confirmed live that a native
+    // document.addEventListener() never catches it (DevTools test: manually
+    // registering one after a real AJAX submission still never fired).
+    // jQuery(document).on(...) is the one that actually works; the native
+    // listener is kept too in case a future WPForms version dispatches this
+    // as a real DOM event instead.
+    document.addEventListener( 'wpformsAjaxSubmitSuccess', csicRedirectAfterSubmit );
+    if ( window.jQuery ) {
+      window.jQuery( document ).on( 'wpformsAjaxSubmitSuccess', csicRedirectAfterSubmit );
+    }
+  } )();
   </script>
   <?php
 }
