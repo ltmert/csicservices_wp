@@ -1029,3 +1029,41 @@ function csic_products_block_shortcode( $atts ) {
 	return ob_get_clean();
 }
 add_shortcode( 'csic_products_block', 'csic_products_block_shortcode' );
+
+/**
+ * CSIC: 301 redirect for renamed Pages.
+ *
+ * Core's wp_old_slug_redirect() explicitly skips hierarchical post types
+ * ("Do not attempt redirect for hierarchical post types" in
+ * wp-includes/query.php), so renaming a Page's slug 404s on the old URL
+ * instead of 301-redirecting the way a renamed Post does. This restores
+ * the same _wp_old_slug lookup for pages specifically, running just before
+ * core's own handler on the same hook.
+ */
+function csic_old_page_slug_redirect() {
+	if ( ! is_404() || '' === get_query_var( 'pagename' ) ) {
+		return;
+	}
+
+	global $wpdb;
+	$old_slug = basename( get_query_var( 'pagename' ) );
+	$post_id  = $wpdb->get_var(
+		$wpdb->prepare(
+			"SELECT post_id FROM {$wpdb->postmeta} WHERE meta_key = '_wp_old_slug' AND meta_value = %s LIMIT 1",
+			$old_slug
+		)
+	);
+
+	if ( ! $post_id ) {
+		return;
+	}
+
+	$post = get_post( $post_id );
+	if ( ! $post || 'page' !== $post->post_type || 'publish' !== $post->post_status ) {
+		return;
+	}
+
+	wp_safe_redirect( get_permalink( $post_id ), 301 );
+	exit;
+}
+add_action( 'template_redirect', 'csic_old_page_slug_redirect', 9 );
