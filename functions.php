@@ -1041,12 +1041,22 @@ add_shortcode( 'csic_products_block', 'csic_products_block_shortcode' );
  * core's own handler on the same hook.
  */
 function csic_old_page_slug_redirect() {
-	if ( ! is_404() || '' === get_query_var( 'pagename' ) ) {
+	if ( ! is_404() ) {
+		return;
+	}
+
+	// Depending on which rewrite rule matched, the attempted slug may land
+	// in 'pagename' or in the generic 'name' query var -- check both.
+	$old_slug = get_query_var( 'pagename' );
+	if ( '' === $old_slug ) {
+		$old_slug = get_query_var( 'name' );
+	}
+	if ( '' === $old_slug ) {
 		return;
 	}
 
 	global $wpdb;
-	$old_slug = basename( get_query_var( 'pagename' ) );
+	$old_slug = basename( $old_slug );
 	$post_id  = $wpdb->get_var(
 		$wpdb->prepare(
 			"SELECT post_id FROM {$wpdb->postmeta} WHERE meta_key = '_wp_old_slug' AND meta_value = %s LIMIT 1",
