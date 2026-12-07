@@ -11,50 +11,34 @@
  * follows (same shape as page-shopify-seo-audit.php).
  *
  * REQUIRED SETUP (do this in wp-admin before pointing ads traffic here):
- *   1. Create a new WPForms form with fields (exact labels matter — the
- *      hidden-field CSS classes below are what the gclid/UTM capture script
- *      targets):
- *        - Text,   label "Full Name"            (required)
- *        - Text,   label "Firm Name"             (required)
- *        - Text,   label "Phone"                 (required)
- *        - Email,  label "Email"                 (required)
- *        - Text,   label "Website"               (required)
- *        - Text,   label "Main Practice Areas"   (required)
- *        - Text,   label "City in Tennessee"     (required)
- *        - Hidden, label "gclid",            CSS class csic-f-gclid
- *        - Hidden, label "utm_source",       CSS class csic-f-utm_source
- *        - Hidden, label "utm_medium",       CSS class csic-f-utm_medium
- *        - Hidden, label "utm_campaign",     CSS class csic-f-utm_campaign
- *        - Hidden, label "utm_term",         CSS class csic-f-utm_term
- *        - Hidden, label "Landing Page URL", CSS class csic-f-landing-page
- *      Settings > Notifications: set "Send To Email Address" to whoever
- *      should be notified of a new lead.
- *      Settings > Spam Protection: leave Honeypot on, do NOT enable
- *      reCAPTCHA (keeps friction/conversion rate consistent with the other
- *      landing pages).
+ *   1. This page uses the existing WPForms form 6157 (set below). Confirm
+ *      it collects what this offer needs — name, firm name, phone, email,
+ *      website, main practice areas, city in Tennessee — and, if you want
+ *      gclid/UTM capture to work, that it has hidden fields with these CSS
+ *      classes (the script at the bottom of this file fills them from the
+ *      URL on page load; if the field classes differ, update the script to
+ *      match instead of adding new hidden fields to the form):
+ *        - csic-f-gclid, csic-f-utm_source, csic-f-utm_medium,
+ *          csic-f-utm_campaign, csic-f-utm_term, csic-f-landing-page
  *      Settings > Confirmations: type "Message" (inline) — NOT "Show Page",
  *      or the thank-you redirect and Google Ads conversion event below
  *      never fire (same requirement as page-shopify-seo-audit.php).
- *   2. Set CSIC_TN_INTAKE_WPFORMS_ID below to that form's ID.
- *   3. Create a Page at /tennessee-intake-thank-you/ assigned the
+ *   2. Create a Page at /tennessee-intake-thank-you/ assigned the
  *      "CSIC Thank You" template (template-thank-you.php) — the redirect
  *      map in functions.php (csic_landing_thank_you_map()) already points
  *      this template at that URL.
- *   4. Payment: there is no Stripe/WooCommerce checkout on this site today
- *      (confirmed — the "Lead Leak Audit" $49 product is lead-capture only,
- *      invoiced manually). The form below shows a placeholder "pay $49 to
- *      start" notice rather than collecting payment; wire a real payment
- *      step in here once one exists.
- *   5. Tracking: no Google Tag Manager container loads on this site today
+ *   3. Payment: not collected on this page for now, per instruction — the
+ *      lead is just captured and followed up manually.
+ *   4. Tracking: no Google Tag Manager container loads on this site today
  *      (only Microsoft Clarity, see functions.php). The script at the
  *      bottom of this file pushes a custom event to window.dataLayer on
- *      submit and on thank-you view — wire an actual Google Ads conversion
- *      action to those events once GTM/gtag is installed. Do not hardcode a
- *      conversion ID/label here until one exists.
+ *      submit — wire an actual Google Ads conversion action to that event
+ *      once GTM/gtag is installed. Do not hardcode a conversion ID/label
+ *      here until one exists.
  */
 
 if ( ! defined( 'CSIC_TN_INTAKE_WPFORMS_ID' ) ) {
-	define( 'CSIC_TN_INTAKE_WPFORMS_ID', 0 );
+	define( 'CSIC_TN_INTAKE_WPFORMS_ID', 6157 );
 }
 ?>
 <!DOCTYPE html>
@@ -292,9 +276,6 @@ if ( ! defined( 'CSIC_TN_INTAKE_WPFORMS_ID' ) ) {
                     echo '<p style="color:#b91c1c;font-weight:700;">Admin notice: set CSIC_TN_INTAKE_WPFORMS_ID in template-tn-intake-check.php to your WPForms form ID.</p>';
                 }
                 ?>
-                <p class="text-xs text-gray-500 mt-4 text-center">
-                    After you submit, we'll send a secure link to pay the $49 and start — no payment is collected on this page yet.
-                </p>
             </div>
         </div>
     </section>
