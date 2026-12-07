@@ -104,7 +104,12 @@ get_header(); ?>
             <p class="text-slate-sharp mb-12 max-w-lg mx-auto">Convert informational reading into transactional pipeline. Secure a 5-minute technical teardown of your competitor's gaps.</p>
             
             <div class="bg-white rounded-3xl shadow-2xl p-6 md:p-10 audit-form-container text-left border border-slate-800">
-                <?php echo do_shortcode('[wpforms id="5477"]'); ?>
+                <?php
+                // The buyer's-guide post uses a trimmed URL+Email-only copy of this form (#6296);
+                // every other post keeps the full form (#5477) with the Name field.
+                $csic_audit_form_id = ( 6093 === get_the_ID() ) ? 6296 : 5477;
+                echo do_shortcode( '[wpforms id="' . $csic_audit_form_id . '"]' );
+                ?>
             </div>
             <p class="mt-8 text-[10px] text-slate-500 uppercase font-black tracking-[0.3em]">Restricted to One Partnership Per City</p>
         </div>
