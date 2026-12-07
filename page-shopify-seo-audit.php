@@ -371,13 +371,17 @@ function csicFireShopifySeoAuditLead() {
 }
 // WPForms fires this via jQuery's trigger(), which a native
 // document.addEventListener() never catches (confirmed live on the TN intake
-// page) — bind via jQuery too, which is the one that actually works. Native
-// listener kept in case a future WPForms version dispatches this as a real
-// DOM event.
+// page) — bind via jQuery too, which is the one that actually works.
 document.addEventListener( 'wpformsAjaxSubmitSuccess', csicFireShopifySeoAuditLead );
-if ( window.jQuery ) {
-    window.jQuery( document ).on( 'wpformsAjaxSubmitSuccess', csicFireShopifySeoAuditLead );
-}
+// Wait for DOMContentLoaded before checking window.jQuery: this inline
+// script sits earlier in the page than wp_footer()'s own script output
+// (where jQuery itself prints), so jQuery isn't defined yet if checked
+// immediately here even though it loads moments later.
+document.addEventListener( 'DOMContentLoaded', function () {
+    if ( window.jQuery ) {
+        window.jQuery( document ).on( 'wpformsAjaxSubmitSuccess', csicFireShopifySeoAuditLead );
+    }
+} );
 </script>
 
 <?php wp_footer(); ?>

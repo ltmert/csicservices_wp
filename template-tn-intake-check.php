@@ -387,12 +387,17 @@ function csicFireTnIntakeLead() {
 }
 // WPForms fires this via jQuery's trigger(), which a native
 // document.addEventListener() never catches (confirmed live) — bind via
-// jQuery too, which is the one that actually works. Native listener kept in
-// case a future WPForms version dispatches this as a real DOM event.
+// jQuery too, which is the one that actually works.
 document.addEventListener( 'wpformsAjaxSubmitSuccess', csicFireTnIntakeLead );
-if ( window.jQuery ) {
-    window.jQuery( document ).on( 'wpformsAjaxSubmitSuccess', csicFireTnIntakeLead );
-}
+// Wait for DOMContentLoaded before checking window.jQuery: this inline
+// script sits earlier in the page than wp_footer()'s own script output
+// (where jQuery itself prints), so jQuery isn't defined yet if checked
+// immediately here even though it loads moments later.
+document.addEventListener( 'DOMContentLoaded', function () {
+    if ( window.jQuery ) {
+        window.jQuery( document ).on( 'wpformsAjaxSubmitSuccess', csicFireTnIntakeLead );
+    }
+} );
 </script>
 
 <?php wp_footer(); ?>
