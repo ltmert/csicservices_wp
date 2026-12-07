@@ -29,15 +29,19 @@
  *      this template at that URL.
  *   3. Payment: not collected on this page for now, per instruction — the
  *      lead is just captured and followed up manually.
- *   4. Tracking: the Google tag (gtag.js) now loads sitewide — see
+ *   4. Tracking: the Google tag (gtag.js) loads sitewide — see
  *      csic_google_tag() in functions.php — configured for GA4 property
- *      G-E5391QK3HL and Google Ads account AW-1068887017. The script at the
- *      bottom of this file fires a GA4 event on submit; the thank-you page
- *      fires one on view (see template-thank-you.php). Either import those
- *      GA4 events as conversions in Google Ads (Tools > Conversions > New
- *      conversion action > Google Analytics), or, for a classic gtag
- *      conversion, create a conversion action to get a label and add
- *      gtag('event','conversion',{'send_to':'AW-1068887017/LABEL'}).
+ *      G-E5391QK3HL, linked to Google Ads account AW-1068887017. The script
+ *      at the bottom of this file fires the GA4 event "tn_intake_check_lead"
+ *      on submit; the thank-you page fires "tn_intake_check_thank_you_view"
+ *      on view (see template-thank-you.php). Decided approach: these GA4
+ *      events are imported as conversions directly in Google Ads (Tools &
+ *      Settings > Conversions > New conversion action > Google Analytics) —
+ *      no conversion label and no gtag('event','conversion',...) call is
+ *      used or needed. Import only ONE of these as the Google Ads
+ *      conversion (not both, and not alongside any separate GA4
+ *      "form_submit" page-load event already configured for this page), or
+ *      the same lead will be double-counted.
  */
 
 if ( ! defined( 'CSIC_TN_INTAKE_WPFORMS_ID' ) ) {
@@ -368,12 +372,17 @@ document.addEventListener( 'DOMContentLoaded', function () {
     } );
 } );
 
+// Once-per-load guard: WPForms' AJAX success event should only fire once per
+// genuine submission, but this stops a double-click or a stray re-fire from
+// counting as two leads in GA4.
+var tnIntakeLeadFired = false;
 document.addEventListener( 'wpformsAjaxSubmitSuccess', function () {
+    if ( tnIntakeLeadFired ) {
+        return;
+    }
+    tnIntakeLeadFired = true;
     if ( typeof gtag === 'function' ) {
         gtag( 'event', 'tn_intake_check_lead', { form_location: 'tennessee_intake_check_landing_page' } );
-        // TODO: if a dedicated Google Ads conversion action/label is created
-        // for this event (instead of importing the GA4 event in Google Ads),
-        // also fire: gtag('event', 'conversion', {'send_to': 'AW-1068887017/LABEL'});
     }
 } );
 </script>

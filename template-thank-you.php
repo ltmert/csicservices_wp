@@ -66,9 +66,9 @@ foreach ( $csic_ty_config as $csic_ty_key => $csic_ty_data ) {
 }
 
 // GA4 "thank-you page view" event per vertical, picked up by the sitewide
-// Google tag (csic_google_tag() in functions.php). Import as a Google Ads
-// conversion, or add a gtag('event','conversion',{'send_to':'AW-.../LABEL'})
-// call below once a dedicated conversion action/label exists.
+// Google tag (csic_google_tag() in functions.php). Imported directly as a
+// Google Ads conversion from GA4 — no conversion label and no
+// gtag('event','conversion',...) call here.
 $csic_ty_view_events = array(
 	'tennessee' => 'tn_intake_check_thank_you_view',
 );
@@ -177,9 +177,22 @@ $csic_ty_desc = 'Your request has been received. A CSIC engineer will review you
 
 <?php if ( $csic_ty_view_event ) : ?>
 <script>
-if ( typeof gtag === 'function' ) {
-    gtag( 'event', '<?php echo esc_js( $csic_ty_view_event ); ?>' );
-}
+(function () {
+    // sessionStorage guard: a refresh or back-button return to this page
+    // within the same browser session should not count as a second view.
+    var key = 'csic_ty_view_fired_<?php echo esc_js( $csic_ty_view_event ); ?>';
+    try {
+        if ( window.sessionStorage.getItem( key ) ) {
+            return;
+        }
+        window.sessionStorage.setItem( key, '1' );
+    } catch ( e ) {
+        // sessionStorage unavailable (privacy mode, etc.) — fire once anyway.
+    }
+    if ( typeof gtag === 'function' ) {
+        gtag( 'event', '<?php echo esc_js( $csic_ty_view_event ); ?>' );
+    }
+})();
 </script>
 <?php endif; ?>
 
