@@ -281,6 +281,26 @@ function register_csic_menus() {
   );
 }
 
+// Google tag (gtag.js): GA4 + Google Ads, sitewide. GA4 events pushed from
+// individual landing-page templates (e.g. template-tn-intake-check.php) land
+// here automatically; link them to a Google Ads conversion action either by
+// importing the GA4 event as a conversion in Google Ads, or by adding a
+// gtag('event', 'conversion', {'send_to': 'AW-1068887017/LABEL'}) call once a
+// conversion action + label exists for that specific event.
+function csic_google_tag() {
+  ?>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-E5391QK3HL"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-E5391QK3HL');
+    gtag('config', 'AW-1068887017');
+  </script>
+  <?php
+}
+add_action( 'wp_head', 'csic_google_tag' );
+
 // Microsoft Clarity analytics
 function csic_microsoft_clarity() {
   ?>

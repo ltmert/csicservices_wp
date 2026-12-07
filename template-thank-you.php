@@ -53,15 +53,26 @@ if ( $csic_ty_post instanceof WP_Post ) {
 	}
 }
 
-$csic_ty_label = '';
-$csic_ty_title = 'Thank You — Request Received | CSIC Services';
+$csic_ty_label       = '';
+$csic_ty_title       = 'Thank You — Request Received | CSIC Services';
+$csic_ty_matched_key = '';
 foreach ( $csic_ty_config as $csic_ty_key => $csic_ty_data ) {
 	if ( '' !== $csic_ty_slug && false !== strpos( $csic_ty_slug, $csic_ty_key ) ) {
-		$csic_ty_label = $csic_ty_data['label'];
-		$csic_ty_title = 'Thank You — ' . $csic_ty_data['title'] . ' | CSIC Services';
+		$csic_ty_label       = $csic_ty_data['label'];
+		$csic_ty_title       = 'Thank You — ' . $csic_ty_data['title'] . ' | CSIC Services';
+		$csic_ty_matched_key = $csic_ty_key;
 		break;
 	}
 }
+
+// GA4 "thank-you page view" event per vertical, picked up by the sitewide
+// Google tag (csic_google_tag() in functions.php). Import as a Google Ads
+// conversion, or add a gtag('event','conversion',{'send_to':'AW-.../LABEL'})
+// call below once a dedicated conversion action/label exists.
+$csic_ty_view_events = array(
+	'tennessee' => 'tn_intake_check_thank_you_view',
+);
+$csic_ty_view_event  = isset( $csic_ty_view_events[ $csic_ty_matched_key ] ) ? $csic_ty_view_events[ $csic_ty_matched_key ] : '';
 
 $csic_ty_desc = 'Your request has been received. A CSIC engineer will review your details and send your teardown within one business day.';
 ?>
@@ -163,6 +174,14 @@ $csic_ty_desc = 'Your request has been received. A CSIC engineer will review you
         </div>
     </footer>
 </div>
+
+<?php if ( $csic_ty_view_event ) : ?>
+<script>
+if ( typeof gtag === 'function' ) {
+    gtag( 'event', '<?php echo esc_js( $csic_ty_view_event ); ?>' );
+}
+</script>
+<?php endif; ?>
 
 <?php wp_footer(); ?>
 </body>

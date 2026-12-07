@@ -29,12 +29,15 @@
  *      this template at that URL.
  *   3. Payment: not collected on this page for now, per instruction — the
  *      lead is just captured and followed up manually.
- *   4. Tracking: no Google Tag Manager container loads on this site today
- *      (only Microsoft Clarity, see functions.php). The script at the
- *      bottom of this file pushes a custom event to window.dataLayer on
- *      submit — wire an actual Google Ads conversion action to that event
- *      once GTM/gtag is installed. Do not hardcode a conversion ID/label
- *      here until one exists.
+ *   4. Tracking: the Google tag (gtag.js) now loads sitewide — see
+ *      csic_google_tag() in functions.php — configured for GA4 property
+ *      G-E5391QK3HL and Google Ads account AW-1068887017. The script at the
+ *      bottom of this file fires a GA4 event on submit; the thank-you page
+ *      fires one on view (see template-thank-you.php). Either import those
+ *      GA4 events as conversions in Google Ads (Tools > Conversions > New
+ *      conversion action > Google Analytics), or, for a classic gtag
+ *      conversion, create a conversion action to get a label and add
+ *      gtag('event','conversion',{'send_to':'AW-1068887017/LABEL'}).
  */
 
 if ( ! defined( 'CSIC_TN_INTAKE_WPFORMS_ID' ) ) {
@@ -365,14 +368,13 @@ document.addEventListener( 'DOMContentLoaded', function () {
     } );
 } );
 
-// TODO: once a Google Ads conversion action exists, point it at the
-// "tn_intake_check_lead" dataLayer event (form submit) and set up a second
-// conversion action on the thank-you page view itself
-// (/tennessee-intake-thank-you/) for the "view" side of the funnel. Do not
-// hardcode a conversion ID/label here until one is issued.
 document.addEventListener( 'wpformsAjaxSubmitSuccess', function () {
-    window.dataLayer = window.dataLayer || [];
-    window.dataLayer.push( { event: 'tn_intake_check_lead', form_location: 'tennessee_intake_check_landing_page' } );
+    if ( typeof gtag === 'function' ) {
+        gtag( 'event', 'tn_intake_check_lead', { form_location: 'tennessee_intake_check_landing_page' } );
+        // TODO: if a dedicated Google Ads conversion action/label is created
+        // for this event (instead of importing the GA4 event in Google Ads),
+        // also fire: gtag('event', 'conversion', {'send_to': 'AW-1068887017/LABEL'});
+    }
 } );
 </script>
 
