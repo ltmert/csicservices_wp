@@ -57,7 +57,7 @@ if ( ! defined( 'CSIC_TN_INTAKE_WPFORMS_ID' ) ) {
     <?php if ( ! defined( 'RANK_MATH_VERSION' ) ) : ?>
     <title>Intake System Check for Tennessee Solo Attorneys | CSIC Services</title>
     <meta name="description" content="We test your phones, forms, and text follow-up like a real prospect would, then show you what's leaking. $49. Search visibility report included.">
-    <meta name="robots" content="noindex, follow">
+    <meta name="robots" content="index, follow">
     <link rel="canonical" href="<?php echo esc_url( get_permalink() ); ?>">
     <?php endif; ?>
 

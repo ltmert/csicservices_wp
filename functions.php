@@ -491,11 +491,14 @@ add_filter( 'rank_math/frontend/description', 'csic_thank_you_rank_math_descript
 
 /**
  * CSIC: Tennessee attorney intake-check Google Ads landing page — forces
- * noindex (so it never competes with the organic law-firm SEO pages) and
  * the exact title/description the ad promises, in code rather than relying
- * on someone filling in the Rank Math metabox correctly in wp-admin. Rank
- * Math excludes noindex posts from its XML sitemap by default, so this also
- * covers "exclude from the sitemap" with no separate sitemap code needed.
+ * on someone filling in the Rank Math metabox correctly in wp-admin.
+ *
+ * Previously this also forced noindex, so the page wouldn't compete with
+ * the organic law-firm SEO pages. That broke Google Ads' crawl/verification
+ * check on the final URL (AdsBot treats a noindex destination as blocked),
+ * so this page is now index,follow — it's an active paid landing page and
+ * needs to stay crawlable/indexable for Ads to serve against it.
  */
 function csic_tn_intake_seo_meta() {
   return array(
@@ -506,7 +509,7 @@ function csic_tn_intake_seo_meta() {
 
 function csic_tn_intake_rank_math_robots( $robots ) {
   if ( is_page_template( 'template-tn-intake-check.php' ) ) {
-    $robots['index']  = 'noindex';
+    $robots['index']  = 'index';
     $robots['follow'] = 'follow';
   }
   return $robots;
