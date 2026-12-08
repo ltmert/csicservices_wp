@@ -428,6 +428,26 @@ function csic_landing_thank_you_ajax_script() {
 add_action( 'wp_footer', 'csic_landing_thank_you_ajax_script' );
 
 /**
+ * CSIC: these landing-page templates embed a WPForms form, and WPForms'
+ * built-in spam protection stamps a time-sensitive token into the <form>
+ * tag at render time (data-token / data-token-time). LiteSpeed Cache's
+ * default policy serves that exact static HTML — and therefore the same
+ * token — to every visitor for up to 7 days, so a real submission against
+ * an older cached copy gets rejected by WPForms with "This form could not
+ * be submitted due to a security issue." Opt these pages out of the
+ * full-page cache so the token is always freshly generated per visitor.
+ */
+function csic_landing_forms_no_cache() {
+  $templates   = array_keys( csic_landing_thank_you_map() );
+  $templates[] = 'page-shopify-seo-audit.php';
+
+  if ( is_page_template( $templates ) ) {
+    do_action( 'litespeed_control_set_nocache', 'wpforms time-sensitive anti-spam token' );
+  }
+}
+add_action( 'template_redirect', 'csic_landing_forms_no_cache' );
+
+/**
  * CSIC: Rank Math is the source of truth for <head> SEO tags. On the vertical
  * thank-you pages (template-thank-you.php) force noindex plus a per-vertical
  * title/description, so the pages stay out of search without anyone touching
