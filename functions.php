@@ -1181,3 +1181,61 @@ function csic_old_page_slug_redirect() {
 	exit;
 }
 add_action( 'template_redirect', 'csic_old_page_slug_redirect', 9 );
+
+/**
+ * CSIC CRM visitor tracking.
+ *
+ * Prints the CRM's website tracker in the head of every page once a tracking
+ * key is entered in Settings > General > CSIC CRM tracking key. The key comes
+ * from the "csic" account's Visitors tab in the CRM. It isn't a secret: it only
+ * says which CRM account a visit belongs to. Logged-in editors are skipped so
+ * the team's own browsing stays out of the numbers.
+ */
+function csic_crm_tracking_register_setting() {
+	register_setting(
+		'general',
+		'csic_crm_tracking_key',
+		array(
+			'type'              => 'string',
+			'sanitize_callback' => 'csic_crm_tracking_sanitize_key',
+			'default'           => '',
+		)
+	);
+
+	add_settings_field(
+		'csic_crm_tracking_key',
+		'CSIC CRM tracking key',
+		'csic_crm_tracking_key_field',
+		'general'
+	);
+}
+add_action( 'admin_init', 'csic_crm_tracking_register_setting' );
+
+function csic_crm_tracking_sanitize_key( $value ) {
+	$value = strtolower( trim( (string) $value ) );
+
+	return preg_match( '/^[a-z0-9]{16,64}$/', $value ) ? $value : '';
+}
+
+function csic_crm_tracking_key_field() {
+	printf(
+		'<input type="text" id="csic_crm_tracking_key" name="csic_crm_tracking_key" value="%s" class="regular-text code" autocomplete="off" />',
+		esc_attr( get_option( 'csic_crm_tracking_key', '' ) )
+	);
+	echo '<p class="description">From the CRM: the csic account, Visitors tab, Create tracking key. Leave empty to turn tracking off.</p>';
+}
+
+function csic_crm_tracking_script() {
+	$key = get_option( 'csic_crm_tracking_key', '' );
+	if ( '' === $key || ( is_user_logged_in() && current_user_can( 'edit_posts' ) ) ) {
+		return;
+	}
+
+	$crm = 'https://crm.csicservices.com';
+	printf(
+		'<script async src="%s" data-endpoint="%s"></script>' . "\n",
+		esc_url( $crm . '/tracker/csic-visitors.js?v=1' ),
+		esc_url( $crm . '/api/collect/' . rawurlencode( $key ) )
+	);
+}
+add_action( 'wp_head', 'csic_crm_tracking_script', 20 );
