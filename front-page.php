@@ -139,11 +139,15 @@
                     </ul>
                 </div>
             </div>
-            <a href="https://csicservices.com/get-audit/" class="bg-primary text-white px-6 py-3 rounded-lg text-[10px] font-black uppercase tracking-widest text-center btn-animate text-decoration-none">
-                Start Growing
-            </a>
+            <div class="flex items-center gap-6">
+                <?php get_template_part( 'template-parts/csic-header-phone' ); ?>
+                <a href="https://csicservices.com/get-audit/" class="bg-primary text-white px-6 py-3 rounded-lg text-[10px] font-black uppercase tracking-widest text-center btn-animate text-decoration-none">
+                    Start Growing
+                </a>
+            </div>
         </div>
     </nav>
+    <?php get_template_part( 'template-parts/csic-mobile-call' ); ?>
 
     <!-- Hero Section -->
     <header class="relative bg-white py-20 overflow-hidden">
