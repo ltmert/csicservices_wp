@@ -99,8 +99,8 @@ $content_edits = array(
 	// instead of adding a duplicate link to the same target.
 	array(
 		'id'      => 6093,
-		'find'    => 'our <a href="https://csicservices.com/atlanta-law-firm-seo/"><strong>law firm SEO Atlanta services</strong></a> page for the Atlanta-specific detail.',
-		'replace' => 'our <a href="https://csicservices.com/atlanta-law-firm-seo/"><strong>Atlanta law firm SEO</strong></a> page for the Atlanta-specific detail.',
+		'find'    => 'our <a href="https://csicservices.com/atlanta-law-firm-seo/">law firm SEO Atlanta services</a> page for the Atlanta-specific detail.',
+		'replace' => 'our <a href="https://csicservices.com/atlanta-law-firm-seo/">Atlanta law firm SEO</a> page for the Atlanta-specific detail.',
 	),
 	// best-law-firm-seo-company-atlanta-guide (6093): new link to georgia-lawyer-seo.
 	array(
