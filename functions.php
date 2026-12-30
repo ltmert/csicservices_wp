@@ -1239,3 +1239,16 @@ function csic_crm_tracking_script() {
 	);
 }
 add_action( 'wp_head', 'csic_crm_tracking_script', 20 );
+
+/**
+ * CSIC main phone number, shown in the header (template-parts/csic-header-phone.php)
+ * and the phone-only call button (template-parts/csic-mobile-call.php).
+ * Same number as CSIC's directory listings; change it here only.
+ */
+function csic_phone_display() {
+	return '(404) 590-2742';
+}
+
+function csic_phone_tel() {
+	return '+14045902742';
+}

@@ -116,8 +116,12 @@
                 </ul>
             </nav>
 
-            <a href="https://csicservices.com/get-audit/" class="btn-main px-6 py-3 rounded-lg text-[10px] uppercase tracking-widest text-center">
-                Growth Audit
-            </a>
+            <div class="flex items-center gap-6">
+                <?php get_template_part( 'template-parts/csic-header-phone' ); ?>
+                <a href="https://csicservices.com/get-audit/" class="btn-main px-6 py-3 rounded-lg text-[10px] uppercase tracking-widest text-center">
+                    Growth Audit
+                </a>
+            </div>
         </div>
     </header>
+    <?php get_template_part( 'template-parts/csic-mobile-call' ); ?>
