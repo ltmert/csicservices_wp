@@ -1,0 +1,111 @@
+=== POST 6093 ===
+post_id	meta_key	meta_value
+6093	rank_math_internal_links_processed	1
+6093	_thumbnail_id	6092
+6093	_edit_lock	1797421208:4
+6093	rank_math_robots	a:1:{i:0;s:5:"index";}
+6093	rank_math_primary_category	35
+6093	rank_math_analytic_object_id	142
+6093	_edit_last	4
+6093	rank_math_title	Lawyer SEO Atlanta: How to Choose the Best Law Firm SEO Company | CSIC Services
+6093	rank_math_description	Comparing lawyer SEO Atlanta agencies? See what a solo or small firm should expect on scope, price, and contract terms - plus a free visibility check.
+6093	rank_math_seo_score	15
+
+=== POST 6121 ===
+post_id	meta_key	meta_value
+6121	rank_math_internal_links_processed	1
+6121	_thumbnail_id	6120
+6121	_edit_lock	1797419836:4
+6121	_edit_last	4
+6121	_wp_old_slug	atlanta-law-firm-seo-2
+6121	rank_math_analytic_object_id	137
+6121	rank_math_primary_category	35
+6121	rank_math_seo_score	80
+6121	rank_math_title	Atlanta Law Firm SEO for Solo Attorneys | CSIC Services
+6121	rank_math_description	Atlanta law firm SEO for solo and small-firm attorneys. Improve your Google Maps and local search visibility. Get a free local visibility check.
+6121	rank_math_focus_keyword	atlanta law firm seo
+6121	_oembed_7ed39a191ae02b434029c609f9e38a40	<blockquote class="wp-embedded-content" data-secret="LRKEPdF0BT"><a href="https://csicservices.com/csic-law-firm-seo-growth/">CSIC Law Firm SEO Growth</a></blockquote><iframe class="wp-embedded-content" sandbox="allow-scripts" security="restricted" style="position: absolute; visibility: hidden;" title="“CSIC Law Firm SEO Growth” — CSIC Services" src="https://csicservices.com/csic-law-firm-seo-growth/embed/#?secret=HHe8aHQTsU#?secret=LRKEPdF0BT" data-secret="LRKEPdF0BT" width="600" height="338" frameborder="0" marginwidth="0" marginheight="0" scrolling="no"></iframe>
+6121	_oembed_time_7ed39a191ae02b434029c609f9e38a40	1791471746
+6121	rank_math_schema_FAQPage	a:7:{s:8:"metadata";a:5:{s:4:"type";s:8:"template";s:9:"shortcode";s:38:"s-cdced4fc-ed05-400a-b4a0-2023f2a2b6ac";s:9:"isPrimary";s:0:"";s:5:"title";s:3:"FAQ";s:23:"reviewLocationShortcode";s:24:"[rank_math_rich_snippet]";}s:5:"@type";s:7:"FAQPage";s:4:"name";s:11:"%seo_title%";s:3:"url";s:5:"%url%";s:13:"datePublished";s:20:"%date(Y-m-dTH:i:sP)%";s:12:"dateModified";s:24:"%modified(Y-m-dTH:i:sP)%";s:10:"mainEntity";a:5:{i:0;a:3:{s:5:"@type";s:8:"Question";s:4:"name";s:43:"How much does law firm SEO cost in Atlanta?";s:14:"acceptedAnswer";a:2:{s:5:"@type";s:6:"Answer";s:4:"text";s:365:"The cost depends on your practice area, current website, competition, geographic target, and how much foundational work is required. A solo estate-planning attorney targeting a limited area will usually have very different needs from a personal injury firm competing across metro Atlanta. We evaluate those factors before recommending the appropriate scope of work.";}}i:1;a:3:{s:5:"@type";s:8:"Question";s:4:"name";s:50:"How long does SEO take for a new law firm website?";s:14:"acceptedAnswer";a:2:{s:5:"@type";s:6:"Answer";s:4:"text";s:286:"A new website can take several months to develop meaningful organic visibility, and competitive legal searches often require longer. The first 90 days should focus on establishing the technical, local, and content foundation that allows rankings and qualified traffic to grow over time.";}}i:2;a:3:{s:5:"@type";s:8:"Question";s:4:"name";s:53:"Can a solo attorney compete with big firms on Google?";s:14:"acceptedAnswer";a:2:{s:5:"@type";s:6:"Answer";s:4:"text";s:296:"Yes, but trying to compete with large firms for every broad keyword is rarely the best strategy. Solo attorneys can build visibility by targeting the right practice areas, local searches, specific client questions, and geographic opportunities where relevance can outweigh sheer marketing budget.";}}i:3;a:3:{s:5:"@type";s:8:"Question";s:4:"name";s:44:"Do I need a new website before starting SEO?";s:14:"acceptedAnswer";a:2:{s:5:"@type";s:6:"Answer";s:4:"text";s:302:"Not necessarily. If your existing website is technically sound, mobile-friendly, fast, and structured around your practice areas, it may be more efficient to improve it. If the current site has major structural or technical limitations, rebuilding it with SEO in mind may produce a stronger foundation.";}}i:4;a:3:{s:5:"@type";s:8:"Question";s:4:"name";s:51:"Is your marketing compliant with Georgia Bar rules?";s:14:"acceptedAnswer";a:2:{s:5:"@type";s:6:"Answer";s:4:"text";s:363:"Our legal marketing approach is designed with Georgia attorney advertising requirements in mind. We avoid misleading promises, unsupported specialist or expert claims, and other aggressive tactics that can create compliance concerns. Attorneys should always review final marketing materials for compliance with the professional rules applicable to their practice.";}}}}
+6121	rank_math_shortcode_schema_s-cdced4fc-ed05-400a-b4a0-2023f2a2b6ac	43737
+6121	rank_math_rich_snippet	off
+6121	rank_math_schema_Service	a:7:{s:8:"metadata";a:5:{s:4:"type";s:8:"template";s:9:"shortcode";s:38:"s-351f3946-5074-48d4-9859-c717e5003423";s:9:"isPrimary";s:0:"";s:5:"title";s:7:"Service";s:23:"reviewLocationShortcode";s:24:"[rank_math_rich_snippet]";}s:5:"@type";s:7:"Service";s:4:"name";s:11:"%seo_title%";s:11:"description";s:17:"%seo_description%";s:11:"serviceType";s:34:"Law Firm SEO and Digital Marketing";s:6:"offers";a:2:{s:5:"@type";s:5:"Offer";s:12:"availability";s:7:"InStock";}s:5:"image";a:2:{s:5:"@type";s:11:"ImageObject";s:3:"url";s:16:"%post_thumbnail%";}}
+6121	rank_math_shortcode_schema_s-351f3946-5074-48d4-9859-c717e5003423	43740
+6121	rank_math_robots	a:1:{i:0;s:5:"index";}
+
+=== POST 6071 ===
+post_id	meta_key	meta_value
+6071	rank_math_internal_links_processed	1
+6071	rank_math_robots	a:1:{i:0;s:5:"index";}
+6071	rank_math_primary_category	35
+6071	rank_math_analytic_object_id	147
+6071	_edit_last	4
+6071	_edit_lock	1797420971:4
+6071	rank_math_seo_score	22
+
+=== POST 4291 ===
+post_id	meta_key	meta_value
+4291	_thumbnail_id	6061
+4291	ekit_post_views_count	156
+4291	_edit_lock	1790188478:4
+4291	rank_math_analytic_object_id	44
+4291	rank_math_internal_links_processed	1
+4291	rank_math_seo_score	70
+4291	_edit_last	4
+4291	rank_math_title	Atlanta Reputation Management | Data-Driven Brand Defense
+4291	rank_math_description	Protect and grow your brand with tech-enabled Atlanta reputation management. Monitor sentiment, suppress negative SERPs, and scale positive reviews.
+4291	rank_math_focus_keyword	Reputation Management
+4291	rank_math_primary_category	1
+4291	_wp_old_slug	protecting-your-digital-brand-essential-strategies-for-atlanta-reputation-management
+4291	_wp_old_slug	strategies-for-atlanta-reputation-management
+4291	_wp_old_slug	atlanta-reputation-management
+
+=== POST 5797 ===
+post_id	meta_key	meta_value
+5797	rank_math_internal_links_processed	1
+5797	_thumbnail_id	5796
+5797	rank_math_robots	a:1:{i:0;s:5:"index";}
+5797	rank_math_primary_category	35
+5797	rank_math_analytic_object_id	155
+5797	_edit_last	3
+
+=== POST 6070 ===
+post_id	meta_key	meta_value
+6070	rank_math_internal_links_processed	1
+6070	rank_math_robots	a:1:{i:0;s:5:"index";}
+6070	rank_math_primary_category	35
+6070	rank_math_analytic_object_id	149
+6070	_edit_last	4
+6070	_edit_lock	1797419242:4
+6070	rank_math_seo_score	20
+
+=== POST 5522 ===
+post_id	meta_key	meta_value
+5522	_edit_lock	1791384679:4
+5522	rank_math_seo_score	47
+5522	rank_math_internal_links_processed	1
+5522	_wp_page_template	template-law-seo.php
+5522	_edit_last	4
+5522	rank_math_analytic_object_id	115
+5522	rank_math_title	Law Firm SEO for High-Value Leads | CSIC Services
+5522	rank_math_description	Grow your law firm with local SEO built to improve rankings, strengthen authority and attract high-value leads in your market. Get free gap analysis!
+5522	rank_math_focus_keyword	law firm seo
+5522	rank_math_robots	a:1:{i:0;s:7:"noindex";}
+5522	rank_math_canonical_url	https://csicservices.com/csic-law-firm-seo-growth/
+
+=== POST 4305 ===
+post_id	meta_key	meta_value
+4305	_thumbnail_id	4297
+4305	ekit_post_views_count	160
+4305	_edit_lock	1790382002:4
+4305	rank_math_analytic_object_id	39
+4305	rank_math_internal_links_processed	1
+4305	rank_math_seo_score	76
+4305	_edit_last	4
+4305	rank_math_title	Reputation Management Atlanta is Critical for Growth
+4305	rank_math_description	Reputation Management Atlanta is vital for business growth. Build trust and protect your
+		brand's image in Georgia. See how we can help you thrive!
+4305	rank_math_focus_keyword	reputation management
+4305	rank_math_primary_category	1
+4305	_wp_old_slug	building-trust-in-the-peach-state-why-reputation-management-atlanta-is-critical-for-growth
+

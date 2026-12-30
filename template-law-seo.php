@@ -55,7 +55,7 @@
         <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-16 items-center">
             <div class="relative z-10">
                 <span class="text-primary font-bold uppercase tracking-widest text-xs mb-4 block">Exclusive for Personal Injury & Criminal Defense Firms</span>
-                <h1>Dominate Your <span class="text-primary">Local Market</span>. Win the High-Value Leads.</h1>
+                <h1>A Law Firm Growth <span class="text-primary">Service</span>, Proven by a Real Case Study.</h1>
                 <p class="text-xl text-gray-500 mt-8 mb-10 leading-relaxed">Most Law Firms are invisible on Page 1. We engineer the technical authority and local SEO infrastructure that puts your firm in front of clients when they need you most.</p>
                 <div class="flex flex-col sm:flex-row gap-4">
                     <a href="#gap-analysis" class="bg-primary text-white px-10 py-5 rounded-xl font-bold text-lg btn-hover text-center">Get Your Free Gap Analysis</a>
@@ -103,6 +103,7 @@
                 <span class="text-blue-400 font-bold uppercase tracking-widest text-[10px]">Case Study: Sirins Legal</span>
                 <h2 class="text-white mt-4 mb-6">300% Organic Growth in <span class="text-blue-400">90 Days</span>.</h2>
                 <p class="text-gray-400 text-lg mb-8 leading-relaxed">By stripping out their legacy technical debt and deploying our <b>"Authority Engine"</b>, we took Sirins from 2,000 to 8,000 monthly visitors.</p>
+                <p class="text-gray-400 text-sm mb-8 leading-relaxed">Want the same approach for your firm? See our full <a href="https://csicservices.com/best-law-firm-seo-company-atlanta-guide/" class="text-blue-400 underline">law firm SEO services</a> breakdown.</p>
                 <div class="grid grid-cols-2 gap-8">
                     <div class="border-l-2 border-blue-500 pl-4">
                         <div class="text-3xl font-black text-white">4.0X</div>
